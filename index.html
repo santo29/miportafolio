@@ -1,0 +1,1046 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Santo Montilla — AutoContent AI Agency & Developer. Automatización de contenido con AI, desarrollo de apps Android y software a medida. Santo Domingo, RD." />
+  <meta property="og:title" content="Santo Montilla — AutoContent AI Agency" />
+  <meta property="og:description" content="Tu negocio publicando contenido todos los días, en piloto automático." />
+  <meta property="og:type" content="website" />
+  <title>Santo Montilla — AutoContent AI Agency</title>
+  <link rel="preconnect" href="https://api.fontshare.com" crossorigin />
+  <link href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700&display=swap" rel="stylesheet" />
+  <style>
+    /* ─── RESET & BASE ─── */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Satoshi', system-ui, -apple-system, sans-serif;
+      background: #0F1117;
+      color: #F0F0F0;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+    a { text-decoration: none; color: inherit; }
+    button { font-family: inherit; cursor: pointer; border: none; background: none; }
+    img { max-width: 100%; }
+    ul { list-style: none; }
+
+    /* ─── VARIABLES ─── */
+    :root {
+      --bg: #0F1117;
+      --surface: #1A1D27;
+      --surface2: #22253A;
+      --border: #2A2D3A;
+      --text: #F0F0F0;
+      --muted: #8B8FA8;
+      --primary: #00C896;
+      --primary-fg: #0F1117;
+      --primary-dark: #00a87a;
+      --radius: 12px;
+      --radius-lg: 16px;
+      --radius-xl: 20px;
+    }
+
+    /* ─── TYPOGRAPHY ─── */
+    h1 { font-size: clamp(2.2rem, 5vw, 3.8rem); font-weight: 700; line-height: 1.12; letter-spacing: -0.02em; }
+    h2 { font-size: clamp(1.8rem, 3.5vw, 2.6rem); font-weight: 700; letter-spacing: -0.02em; line-height: 1.2; }
+    h3 { font-size: 1.1rem; font-weight: 700; }
+    p  { line-height: 1.65; }
+
+    /* ─── UTILITIES ─── */
+    .container { max-width: 1100px; margin: 0 auto; padding: 0 1.5rem; }
+    .text-primary { color: var(--primary); }
+    .section { padding: 6rem 0; }
+    .section-alt { background: rgba(26,29,39,0.5); }
+    .badge {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 5px 14px; border-radius: 999px;
+      border: 1px solid rgba(0,200,150,0.3);
+      background: rgba(0,200,150,0.08);
+      color: var(--primary); font-size: 0.72rem; font-weight: 600;
+      margin-bottom: 1.2rem;
+    }
+    .badge .dot { width: 6px; height: 6px; border-radius: 50%; background: var(--primary); }
+    .tag-chip {
+      display: inline-block; padding: 3px 10px;
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 6px; font-size: 0.72rem; color: var(--muted);
+    }
+    .card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: var(--radius-lg); padding: 2rem;
+      transition: border-color 0.25s, transform 0.25s;
+    }
+    .card:hover { border-color: rgba(0,200,150,0.4); transform: translateY(-3px); }
+    .btn-primary {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 0.8rem 1.8rem; background: var(--primary); color: var(--primary-fg);
+      font-weight: 700; font-size: 0.88rem; border-radius: var(--radius);
+      transition: background 0.2s, transform 0.15s;
+      box-shadow: 0 0 20px rgba(0,200,150,0.25);
+    }
+    .btn-primary:hover { background: var(--primary-dark); transform: scale(1.04); }
+    .btn-primary:active { transform: scale(0.97); }
+    .btn-outline {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 0.8rem 1.8rem; border: 1px solid var(--border); color: var(--text);
+      font-weight: 600; font-size: 0.88rem; border-radius: var(--radius);
+      transition: border-color 0.2s, color 0.2s;
+    }
+    .btn-outline:hover { border-color: rgba(0,200,150,0.5); color: var(--primary); }
+    .section-title { text-align: center; margin-bottom: 3.5rem; }
+    .section-title h2 { margin-bottom: 0.8rem; }
+    .section-title p { color: var(--muted); font-size: 1.05rem; max-width: 520px; margin: 0 auto; }
+    .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+    .grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem; }
+    @media (max-width: 900px) { .grid-3, .grid-4 { grid-template-columns: 1fr 1fr; } }
+    @media (max-width: 640px) { .grid-2, .grid-3, .grid-4 { grid-template-columns: 1fr; } }
+
+    /* ─── ANIMATIONS ─── */
+    @keyframes float1 { 0%,100%{transform:translateY(0) rotate(-1.5deg)} 50%{transform:translateY(-10px) rotate(-1.5deg)} }
+    @keyframes float2 { 0%,100%{transform:translateY(0) rotate(1.5deg)} 50%{transform:translateY(-14px) rotate(1.5deg)} }
+    @keyframes float3 { 0%,100%{transform:translateY(0) rotate(-1deg)} 50%{transform:translateY(-8px) rotate(-1deg)} }
+    @keyframes pulse { 0%,100%{opacity:0.4;transform:scale(1)} 50%{opacity:0;transform:scale(1.6)} }
+    @keyframes pingRing { 0%{transform:scale(1);opacity:0.4} 100%{transform:scale(1.7);opacity:0} }
+    .fade-in { opacity: 0; transform: translateY(20px); transition: opacity 0.6s ease, transform 0.6s ease; }
+    .fade-in.visible { opacity: 1; transform: translateY(0); }
+    .delay-1 { transition-delay: 0.1s; }
+    .delay-2 { transition-delay: 0.2s; }
+    .delay-3 { transition-delay: 0.3s; }
+    .delay-4 { transition-delay: 0.4s; }
+    .pulse-dot { animation: pulse 2s ease-in-out infinite; }
+
+    /* ─── NAVBAR ─── */
+    #navbar {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+      transition: background 0.3s, border-bottom 0.3s;
+    }
+    #navbar.scrolled {
+      background: rgba(15,17,23,0.92);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-inner {
+      display: flex; align-items: center; justify-content: space-between;
+      height: 64px; padding: 0 1.5rem; max-width: 1100px; margin: 0 auto;
+    }
+    .nav-logo { display: flex; align-items: center; gap: 10px; cursor: pointer; }
+    .nav-logo-text { line-height: 1; }
+    .nav-logo-text .name { font-weight: 700; font-size: 0.88rem; color: var(--text); letter-spacing: -0.02em; }
+    .nav-logo-text .sub { font-weight: 600; font-size: 0.55rem; color: var(--primary); letter-spacing: 0.12em; }
+    .nav-links { display: flex; align-items: center; gap: 2rem; }
+    .nav-links a { font-size: 0.85rem; color: var(--muted); transition: color 0.2s; }
+    .nav-links a:hover { color: var(--text); }
+    .nav-cta { padding: 0.5rem 1.2rem; background: var(--primary); color: var(--primary-fg); font-weight: 700; font-size: 0.82rem; border-radius: 8px; transition: background 0.2s, transform 0.15s; }
+    .nav-cta:hover { background: var(--primary-dark); transform: scale(1.04); }
+    .nav-mobile-btn { display: none; color: var(--muted); padding: 6px; }
+    .nav-mobile-menu { display: none; border-top: 1px solid var(--border); background: var(--surface); padding: 0.5rem 0; }
+    .nav-mobile-menu a, .nav-mobile-menu button { display: block; width: 100%; text-align: left; padding: 0.75rem 1.5rem; font-size: 0.9rem; color: var(--muted); transition: color 0.2s, background 0.2s; background: none; cursor: pointer; }
+    .nav-mobile-menu a:hover, .nav-mobile-menu button:hover { color: var(--text); background: rgba(255,255,255,0.03); }
+    @media (max-width: 768px) {
+      .nav-links, .nav-cta { display: none; }
+      .nav-mobile-btn { display: block; }
+    }
+
+    /* ─── HERO ─── */
+    #hero {
+      min-height: 100vh; display: flex; align-items: center;
+      padding-top: 5rem; padding-bottom: 3rem; position: relative; overflow: hidden;
+    }
+    .hero-grid {
+      position: absolute; inset: 0; opacity: 0.025;
+      background-image: linear-gradient(rgba(0,200,150,0.4) 1px, transparent 1px), linear-gradient(90deg, rgba(0,200,150,0.4) 1px, transparent 1px);
+      background-size: 40px 40px;
+    }
+    .hero-glow {
+      position: absolute; top: 30%; left: 20%; width: 500px; height: 500px;
+      border-radius: 50%; opacity: 0.06;
+      background: radial-gradient(circle, #00C896, transparent);
+      pointer-events: none;
+    }
+    .hero-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: center; position: relative; z-index: 1; }
+    .hero-stats { display: flex; align-items: center; gap: 1.5rem; margin-top: 2.5rem; }
+    .hero-stat .val { font-size: 1.6rem; font-weight: 700; color: var(--text); }
+    .hero-stat .lbl { font-size: 0.72rem; color: var(--muted); }
+    .hero-stat.accent .val { color: var(--primary); }
+    .hero-divider { width: 1px; height: 2rem; background: var(--border); }
+    .hero-btns { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 2rem; }
+    .mock-posts { position: relative; height: 440px; }
+    .mock-card {
+      position: absolute; width: 220px;
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: var(--radius); padding: 12px; box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+    }
+    .mock-card:nth-child(1) { top: 0; left: 0; animation: float1 5s ease-in-out infinite; }
+    .mock-card:nth-child(2) { top: 0; left: 55%; animation: float2 6s ease-in-out infinite; }
+    .mock-card:nth-child(3) { top: 36%; left: 6%; animation: float3 5.5s ease-in-out infinite; }
+    .mock-card:nth-child(4) { top: 36%; left: 52%; animation: float1 7s ease-in-out infinite; }
+    .mock-card:nth-child(5) { top: 72%; left: 25%; animation: float2 5s ease-in-out infinite; }
+    .mock-header { display: flex; align-items: center; gap: 6px; margin-bottom: 8px; }
+    .mock-icon { width: 22px; height: 22px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 11px; }
+    .mock-platform { font-size: 0.72rem; font-weight: 600; color: var(--text); }
+    .mock-time { font-size: 0.65rem; color: var(--muted); margin-left: auto; }
+    .mock-text { font-size: 0.7rem; color: var(--muted); line-height: 1.4; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+    .mock-footer { display: flex; align-items: center; gap: 8px; margin-top: 8px; padding-top: 8px; border-top: 1px solid var(--border); font-size: 0.65rem; color: var(--muted); }
+    .mock-auto { margin-left: auto; display: flex; align-items: center; gap: 4px; color: var(--primary); font-weight: 600; font-size: 0.65rem; }
+    .mock-auto .dot { width: 5px; height: 5px; border-radius: 50%; background: var(--primary); }
+    @media (max-width: 900px) {
+      .hero-layout { grid-template-columns: 1fr; }
+      .mock-posts { display: none; }
+    }
+
+    /* ─── ABOUT ─── */
+    .about-layout { display: grid; grid-template-columns: 1fr 2fr; gap: 4rem; align-items: center; }
+    .avatar {
+      width: 130px; height: 130px; border-radius: 24px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 3rem; font-weight: 900; color: var(--primary);
+      background: linear-gradient(135deg, rgba(0,200,150,0.12), rgba(0,200,150,0.25));
+      border: 2px solid rgba(0,200,150,0.35);
+      position: relative;
+    }
+    .avatar-badge {
+      position: absolute; bottom: -8px; right: -8px;
+      width: 36px; height: 36px; border-radius: 10px;
+      background: var(--primary); display: flex; align-items: center; justify-content: center;
+    }
+    .social-links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 1.5rem; }
+    .social-link {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 7px 14px; border: 1px solid var(--border); border-radius: 10px;
+      background: var(--surface); font-size: 0.78rem; color: var(--muted);
+      transition: border-color 0.2s, color 0.2s;
+    }
+    .social-link:hover { border-color: rgba(0,200,150,0.4); color: var(--primary); }
+    .skills-row { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 1rem; }
+    @media (max-width: 768px) { .about-layout { grid-template-columns: 1fr; } }
+
+    /* ─── SERVICES ─── */
+    .service-card { display: flex; flex-direction: column; }
+    .service-icon { width: 44px; height: 44px; border-radius: 12px; background: rgba(0,200,150,0.1); display: flex; align-items: center; justify-content: center; margin-bottom: 1rem; }
+    .service-tag { font-size: 0.68rem; font-weight: 700; color: var(--primary); text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 4px; }
+    .service-chips { display: flex; flex-wrap: wrap; gap: 5px; margin: 0.75rem 0 1.25rem; }
+    .service-btn {
+      margin-top: auto; padding: 9px 0; border: 1px solid rgba(0,200,150,0.3);
+      border-radius: 10px; color: var(--primary); font-size: 0.82rem; font-weight: 600;
+      text-align: center; transition: background 0.2s; cursor: pointer; display: block; width: 100%;
+    }
+    .service-btn:hover { background: rgba(0,200,150,0.08); }
+
+    /* ─── PROJECTS ─── */
+    .project-card { display: flex; flex-direction: column; }
+    .proj-meta { display: flex; align-items: center; justify-content: space-between; margin-bottom: 10px; }
+    .proj-cat { font-size: 0.72rem; font-weight: 600; color: var(--primary); background: rgba(0,200,150,0.1); padding: 3px 10px; border-radius: 6px; }
+    .proj-status { display: flex; align-items: center; gap: 4px; font-size: 0.68rem; color: var(--muted); }
+    .status-dot { width: 6px; height: 6px; border-radius: 50%; }
+    .proj-tags { display: flex; flex-wrap: wrap; gap: 5px; margin: 10px 0; }
+    .proj-link { font-size: 0.78rem; color: var(--primary); font-weight: 600; margin-top: auto; }
+    .proj-link:hover { opacity: 0.8; }
+    .add-project-btn {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 0.65rem 1.4rem; background: var(--primary); color: var(--primary-fg);
+      font-weight: 700; font-size: 0.82rem; border-radius: 10px;
+      transition: background 0.2s, transform 0.15s;
+      box-shadow: 0 0 16px rgba(0,200,150,0.2); cursor: pointer;
+    }
+    .add-project-btn:hover { background: var(--primary-dark); transform: scale(1.03); }
+
+    /* Upload form */
+    #upload-form-wrap {
+      display: none; margin-bottom: 2.5rem;
+      background: var(--surface); border: 1px solid rgba(0,200,150,0.3);
+      border-radius: var(--radius-lg); padding: 1.75rem;
+    }
+    #upload-form-wrap.open { display: block; }
+    .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+    .form-full { grid-column: 1 / -1; }
+    .form-group label { display: block; font-size: 0.75rem; color: var(--muted); font-weight: 600; margin-bottom: 6px; }
+    .form-group input, .form-group select, .form-group textarea {
+      width: 100%; padding: 10px 14px;
+      background: var(--surface2); border: 1px solid var(--border); border-radius: 10px;
+      color: var(--text); font-size: 0.85rem; font-family: inherit;
+      transition: border-color 0.2s; resize: vertical;
+    }
+    .form-group input:focus, .form-group select:focus, .form-group textarea:focus { outline: none; border-color: var(--primary); }
+    .form-group select option { background: var(--surface2); }
+    .form-actions { display: flex; justify-content: flex-end; gap: 10px; margin-top: 1rem; grid-column: 1 / -1; }
+    .btn-cancel { padding: 8px 20px; border: 1px solid var(--border); border-radius: 10px; color: var(--muted); font-size: 0.82rem; transition: border-color 0.2s; }
+    .btn-cancel:hover { border-color: rgba(0,200,150,0.3); }
+    .btn-publish { padding: 8px 24px; background: var(--primary); color: var(--primary-fg); font-weight: 700; font-size: 0.82rem; border-radius: 10px; transition: background 0.2s; }
+    .btn-publish:hover { background: var(--primary-dark); }
+    @media (max-width: 640px) { .form-grid { grid-template-columns: 1fr; } }
+
+    /* ─── HOW IT WORKS ─── */
+    .steps-wrap { position: relative; max-width: 740px; margin: 0 auto; }
+    .steps-line { position: absolute; left: 32px; top: 32px; bottom: 32px; width: 1px; background: linear-gradient(to bottom, var(--primary) 0%, rgba(0,200,150,0.2) 100%); }
+    .step-row { display: flex; gap: 1.5rem; margin-bottom: 2rem; }
+    .step-num {
+      flex-shrink: 0; width: 64px; height: 64px; border-radius: 16px;
+      border: 2px solid var(--primary); background: rgba(0,200,150,0.08);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.4rem; font-weight: 700; color: var(--primary); z-index: 1;
+    }
+    .step-card { flex: 1; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 1.5rem; transition: border-color 0.2s; }
+    .step-card:hover { border-color: rgba(0,200,150,0.3); }
+    .step-chips { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 10px; }
+    @media (max-width: 600px) { .steps-line { display: none; } .step-num { width: 48px; height: 48px; font-size: 1.1rem; } }
+
+    /* ─── PRICING ─── */
+    .pricing-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; align-items: start; }
+    .pricing-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-xl); padding: 2rem; position: relative; transition: border-color 0.2s; }
+    .pricing-card:hover { border-color: rgba(0,200,150,0.3); }
+    .pricing-card.featured { border: 2px solid var(--primary); background: rgba(0,200,150,0.04); transform: scale(1.04); box-shadow: 0 0 40px rgba(0,200,150,0.12); }
+    .pricing-badge { position: absolute; top: -13px; left: 50%; transform: translateX(-50%); padding: 3px 16px; background: var(--primary); color: var(--primary-fg); font-size: 0.72rem; font-weight: 700; border-radius: 999px; white-space: nowrap; }
+    .price-val { font-size: 3rem; font-weight: 700; color: var(--text); }
+    .price-val.accent { color: var(--primary); }
+    .price-period { font-size: 0.85rem; color: var(--muted); }
+    .price-setup { font-size: 0.72rem; color: var(--muted); margin-top: 4px; }
+    .price-features { margin: 1.5rem 0; space-y: 0.75rem; display: flex; flex-direction: column; gap: 10px; }
+    .price-feature { display: flex; align-items: center; gap: 8px; font-size: 0.85rem; color: var(--muted); }
+    .price-check { color: var(--primary); font-size: 0.9rem; flex-shrink: 0; }
+    .price-btn {
+      display: block; width: 100%; text-align: center; padding: 0.75rem;
+      border-radius: 10px; font-weight: 700; font-size: 0.85rem; transition: all 0.2s;
+    }
+    .price-btn.outline { border: 1px solid var(--border); color: var(--text); background: transparent; }
+    .price-btn.outline:hover { background: var(--surface2); }
+    .price-btn.filled { background: var(--primary); color: var(--primary-fg); box-shadow: 0 0 20px rgba(0,200,150,0.25); }
+    .price-btn.filled:hover { background: var(--primary-dark); transform: scale(1.03); }
+    @media (max-width: 860px) { .pricing-grid { grid-template-columns: 1fr; } .pricing-card.featured { transform: none; } }
+
+    /* ─── FAQ ─── */
+    .faq-list { max-width: 700px; margin: 0 auto; display: flex; flex-direction: column; gap: 10px; }
+    .faq-item { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; }
+    .faq-btn { width: 100%; display: flex; align-items: center; justify-content: space-between; padding: 1.1rem 1.4rem; text-align: left; transition: background 0.2s; }
+    .faq-btn:hover { background: rgba(255,255,255,0.02); }
+    .faq-q { font-size: 0.88rem; font-weight: 600; color: var(--text); padding-right: 1rem; }
+    .faq-icon { flex-shrink: 0; font-size: 1.1rem; color: var(--muted); font-weight: 300; transition: transform 0.2s; }
+    .faq-item.open .faq-icon { transform: rotate(45deg); color: var(--primary); }
+    .faq-answer { display: none; padding: 0 1.4rem 1.2rem; border-top: 1px solid var(--border); }
+    .faq-answer p { font-size: 0.85rem; color: var(--muted); line-height: 1.7; padding-top: 1rem; }
+    .faq-item.open .faq-answer { display: block; }
+
+    /* ─── CTA SECTION ─── */
+    #cta-section {
+      background: linear-gradient(135deg, #00C896 0%, #00a87a 100%);
+      padding: 6rem 0; text-align: center;
+    }
+    #cta-section h2 { color: #0F1117; margin-bottom: 0.8rem; }
+    #cta-section p { color: rgba(15,17,23,0.75); font-size: 1.05rem; margin-bottom: 2.5rem; }
+    .cta-btns { display: flex; flex-wrap: wrap; gap: 1rem; justify-content: center; }
+    .cta-btn-dark {
+      display: inline-flex; align-items: center; gap: 10px;
+      padding: 0.9rem 2rem; background: #0F1117; color: white;
+      font-weight: 700; font-size: 0.88rem; border-radius: 14px;
+      transition: opacity 0.2s, transform 0.15s;
+    }
+    .cta-btn-dark:hover { opacity: 0.9; transform: scale(1.04); }
+    .cta-btn-light {
+      display: inline-flex; align-items: center; gap: 10px;
+      padding: 0.9rem 2rem; background: rgba(255,255,255,0.2); color: #0F1117;
+      font-weight: 700; font-size: 0.88rem; border-radius: 14px;
+      border: 1px solid rgba(15,17,23,0.1); transition: background 0.2s, transform 0.15s;
+    }
+    .cta-btn-light:hover { background: rgba(255,255,255,0.3); transform: scale(1.04); }
+    .cta-badges { display: flex; flex-wrap: wrap; justify-content: center; gap: 1.5rem; margin-top: 2.5rem; }
+    .cta-badges span { font-size: 0.78rem; color: rgba(15,17,23,0.6); font-weight: 600; }
+
+    /* ─── FOOTER ─── */
+    footer { background: var(--surface); border-top: 1px solid var(--border); padding: 3.5rem 0 2rem; }
+    .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 3rem; margin-bottom: 2.5rem; }
+    .footer-logo-wrap { display: flex; align-items: center; gap: 10px; margin-bottom: 0.75rem; }
+    .footer-desc { font-size: 0.82rem; color: var(--muted); line-height: 1.65; max-width: 280px; margin-bottom: 1rem; }
+    .footer-available { display: flex; align-items: center; gap: 6px; font-size: 0.72rem; color: var(--primary); font-weight: 600; }
+    .footer-col h4 { font-size: 0.8rem; font-weight: 700; color: var(--text); margin-bottom: 1rem; letter-spacing: 0.04em; text-transform: uppercase; }
+    .footer-col ul { display: flex; flex-direction: column; gap: 8px; }
+    .footer-col li a, .footer-col li button { font-size: 0.82rem; color: var(--muted); transition: color 0.2s; background: none; cursor: pointer; }
+    .footer-col li a:hover, .footer-col li button:hover { color: var(--primary); }
+    .footer-contact-item { display: flex; align-items: center; gap: 6px; font-size: 0.78rem; color: var(--muted); }
+    .footer-bottom { border-top: 1px solid var(--border); padding-top: 1.5rem; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.5rem; }
+    .footer-bottom p { font-size: 0.72rem; color: var(--muted); }
+    @media (max-width: 768px) { .footer-grid { grid-template-columns: 1fr; gap: 2rem; } }
+
+    /* ─── WHATSAPP FLOAT ─── */
+    #wa-fab {
+      position: fixed; bottom: 1.5rem; right: 1.5rem; z-index: 999;
+      width: 56px; height: 56px; border-radius: 50%;
+      background: #25D366; border: none; cursor: pointer;
+      display: flex; align-items: center; justify-content: center;
+      box-shadow: 0 4px 20px rgba(37,211,102,0.35);
+      transition: transform 0.2s;
+    }
+    #wa-fab:hover { transform: scale(1.1); }
+    #wa-fab:active { transform: scale(0.95); }
+    .wa-ring {
+      position: absolute; width: 56px; height: 56px; border-radius: 50%;
+      background: #25D366; opacity: 0.4;
+      animation: pingRing 2s ease-out infinite;
+    }
+    #wa-chat {
+      display: none; position: fixed; bottom: 5rem; right: 1.5rem; z-index: 998;
+      width: 300px; border-radius: 16px; overflow: hidden;
+      box-shadow: 0 12px 40px rgba(0,0,0,0.4);
+      border: 1px solid var(--border);
+    }
+    #wa-chat.open { display: block; }
+    .wa-chat-header { display: flex; align-items: center; gap: 10px; padding: 12px 14px; background: #075E54; }
+    .wa-avatar { width: 38px; height: 38px; border-radius: 50%; background: rgba(255,255,255,0.2); display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 0.78rem; color: white; flex-shrink: 0; }
+    .wa-name { font-weight: 600; font-size: 0.82rem; color: white; }
+    .wa-status { display: flex; align-items: center; gap: 4px; font-size: 0.68rem; color: rgba(255,255,255,0.7); }
+    .wa-status-dot { width: 6px; height: 6px; border-radius: 50%; background: #4ade80; }
+    .wa-close { margin-left: auto; background: none; border: none; color: rgba(255,255,255,0.6); cursor: pointer; font-size: 1.1rem; line-height: 1; padding: 2px; }
+    .wa-close:hover { color: white; }
+    .wa-messages { background: #ECE5DD; padding: 12px; max-height: 220px; overflow-y: auto; display: flex; flex-direction: column; gap: 8px; }
+    .wa-bubble { background: white; border-radius: 12px 12px 12px 2px; padding: 8px 10px; max-width: 90%; box-shadow: 0 1px 2px rgba(0,0,0,0.1); }
+    .wa-bubble p { font-size: 0.75rem; color: #1a1a1a; line-height: 1.5; }
+    .wa-replies { display: flex; flex-direction: column; gap: 5px; margin-top: 4px; }
+    .wa-reply-btn {
+      background: white; border: 1px solid #c3e6c3; border-radius: 10px;
+      padding: 7px 10px; font-size: 0.72rem; color: #1a7a1a; font-weight: 500;
+      cursor: pointer; text-align: left; transition: background 0.15s;
+    }
+    .wa-reply-btn:hover { background: #f0faf0; }
+    .wa-input-row { display: flex; align-items: center; gap: 6px; padding: 8px 10px; background: var(--surface); border-top: 1px solid var(--border); }
+    .wa-input {
+      flex: 1; padding: 7px 12px; background: var(--surface2); border: 1px solid var(--border);
+      border-radius: 20px; font-size: 0.75rem; color: var(--text); font-family: inherit; outline: none;
+    }
+    .wa-input:focus { border-color: var(--primary); }
+    .wa-send { width: 32px; height: 32px; border-radius: 50%; background: #25D366; border: none; cursor: pointer; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+
+    /* ─── TOAST ─── */
+    #toast {
+      position: fixed; bottom: 6rem; left: 50%; transform: translateX(-50%) translateY(30px);
+      background: var(--surface2); border: 1px solid var(--primary);
+      color: var(--text); padding: 12px 24px; border-radius: 12px;
+      font-size: 0.85rem; font-weight: 600; white-space: nowrap;
+      opacity: 0; transition: opacity 0.3s, transform 0.3s; z-index: 9999;
+      pointer-events: none;
+    }
+    #toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+    /* ─── SECTION TITLES ─── */
+    .proj-header { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 1rem; margin-bottom: 3.5rem; }
+  </style>
+</head>
+<body>
+
+<!-- ════════════════════════════════════════ NAVBAR ═══ -->
+<nav id="navbar">
+  <div class="nav-inner">
+    <div class="nav-logo" onclick="scrollTo('hero')">
+      <svg width="30" height="30" viewBox="0 0 32 32" fill="none">
+        <rect width="32" height="32" rx="8" fill="#00C896" fill-opacity="0.12"/>
+        <path d="M9 24L16 9L23 24" stroke="#00C896" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M11.5 19L20.5 19" stroke="#00C896" stroke-width="2.5" stroke-linecap="round"/>
+        <circle cx="16" cy="9" r="2" fill="#00C896"/>
+      </svg>
+      <div class="nav-logo-text">
+        <div class="name">AutoContent</div>
+        <div class="sub">AI AGENCY</div>
+      </div>
+    </div>
+    <div class="nav-links">
+      <a href="#sobre-mi" onclick="nav(event,'sobre-mi')">Sobre mí</a>
+      <a href="#servicios" onclick="nav(event,'servicios')">Servicios</a>
+      <a href="#proyectos" onclick="nav(event,'proyectos')">Proyectos</a>
+      <a href="#precios" onclick="nav(event,'precios')">Precios</a>
+      <a href="#faq" onclick="nav(event,'faq')">FAQ</a>
+    </div>
+    <a href="https://wa.me/18295420292" target="_blank" rel="noopener" class="nav-cta">Contratar ahora</a>
+    <button class="nav-mobile-btn" onclick="toggleMobileMenu()" aria-label="Menú">
+      <svg id="menu-icon" width="22" height="22" viewBox="0 0 22 22" fill="none">
+        <path d="M3 6h16M3 11h16M3 16h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+    </button>
+  </div>
+  <div class="nav-mobile-menu" id="mobile-menu">
+    <button onclick="nav(event,'sobre-mi')">Sobre mí</button>
+    <button onclick="nav(event,'servicios')">Servicios</button>
+    <button onclick="nav(event,'proyectos')">Proyectos</button>
+    <button onclick="nav(event,'precios')">Precios</button>
+    <button onclick="nav(event,'faq')">FAQ</button>
+    <div style="padding:0.5rem 1.5rem">
+      <a href="https://wa.me/18295420292" target="_blank" rel="noopener" class="btn-primary" style="justify-content:center;display:flex">Contratar ahora</a>
+    </div>
+  </div>
+</nav>
+
+<!-- ════════════════════════════════════════ HERO ══════ -->
+<section id="hero">
+  <div class="hero-grid"></div>
+  <div class="hero-glow"></div>
+  <div class="container">
+    <div class="hero-layout">
+      <div>
+        <div class="badge fade-in"><span class="dot pulse-dot"></span>Powered by n8n + Gemini AI · Santo Domingo, RD</div>
+        <h1 class="fade-in delay-1">Tu negocio publicando <span class="text-primary">contenido</span> todos los días, en piloto automático</h1>
+        <p style="color:var(--muted);font-size:1.05rem;margin-top:1.2rem;" class="fade-in delay-2">Automatizamos la creación y publicación de contenido para tu empresa. Blogs, redes sociales y newsletters — sin que muevas un dedo.</p>
+        <div class="hero-btns fade-in delay-3">
+          <a href="https://wa.me/18295420292?text=Hola%20Santo%2C%20quiero%20una%20demo%20gratuita." target="_blank" rel="noopener" class="btn-primary">Solicitar demo gratuita</a>
+          <button class="btn-outline" onclick="scrollTo('como-funciona')">Ver cómo funciona ↓</button>
+        </div>
+        <div class="hero-stats fade-in delay-4">
+          <div class="hero-stat"><div class="val">8+</div><div class="lbl">años exp.</div></div>
+          <div class="hero-divider"></div>
+          <div class="hero-stat"><div class="val">15+</div><div class="lbl">apps publicadas</div></div>
+          <div class="hero-divider"></div>
+          <div class="hero-stat accent"><div class="val">4.9★</div><div class="lbl">Play Store</div></div>
+        </div>
+      </div>
+      <div class="mock-posts fade-in delay-2">
+        <div class="mock-card">
+          <div class="mock-header"><div class="mock-icon" style="background:#E1306C20;color:#E1306C">📸</div><span class="mock-platform">Instagram</span><span class="mock-time">Hace 2 min</span></div>
+          <p class="mock-text">5 razones por las que deberías visitar tu dentista este mes 🦷✨</p>
+          <div class="mock-footer">♡ 234 &nbsp; 💬 18<div class="mock-auto"><div class="dot"></div>Auto</div></div>
+        </div>
+        <div class="mock-card">
+          <div class="mock-header"><div class="mock-icon" style="background:#0077B520;color:#0077B5">💼</div><span class="mock-platform">LinkedIn</span><span class="mock-time">Hace 15 min</span></div>
+          <p class="mock-text">Cómo aumentamos las ventas un 40% usando contenido consistente...</p>
+          <div class="mock-footer">♡ 89 &nbsp; 💬 7<div class="mock-auto"><div class="dot"></div>Auto</div></div>
+        </div>
+        <div class="mock-card">
+          <div class="mock-header"><div class="mock-icon" style="background:#00C89620;color:#00C896">✍️</div><span class="mock-platform">Blog</span><span class="mock-time">Hace 1 hr</span></div>
+          <p class="mock-text">Guía definitiva de cuidado dental para adultos mayores | AutoContent AI</p>
+          <div class="mock-footer">♡ 412 &nbsp; 💬 32<div class="mock-auto"><div class="dot"></div>Auto</div></div>
+        </div>
+        <div class="mock-card">
+          <div class="mock-header"><div class="mock-icon" style="background:#1877F220;color:#1877F2">👥</div><span class="mock-platform">Facebook</span><span class="mock-time">Hace 3 hrs</span></div>
+          <p class="mock-text">¡Hola a todos! Hoy te contamos sobre el nuevo tratamiento que llegó...</p>
+          <div class="mock-footer">♡ 156 &nbsp; 💬 24<div class="mock-auto"><div class="dot"></div>Auto</div></div>
+        </div>
+        <div class="mock-card">
+          <div class="mock-header"><div class="mock-icon" style="background:#F59E0B20;color:#F59E0B">📧</div><span class="mock-platform">Newsletter</span><span class="mock-time">Hace 6 hrs</span></div>
+          <p class="mock-text">Esta semana en salud dental: tips, novedades y tu recordatorio mensual 💌</p>
+          <div class="mock-footer">📤 8.3k enviados<div class="mock-auto"><div class="dot"></div>Auto</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════ ABOUT ══════ -->
+<section id="sobre-mi" class="section section-alt">
+  <div class="container">
+    <div class="about-layout">
+      <div class="fade-in">
+        <div class="avatar">SM
+          <div class="avatar-badge">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M13 10V3L4 14h7v7l9-11h-7z" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+        </div>
+        <div class="social-links">
+          <a href="https://www.linkedin.com/in/santo-montilla-784b28184" target="_blank" rel="noopener" class="social-link">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+            LinkedIn
+          </a>
+          <a href="https://play.google.com/store/apps/dev?id=4890067775081898615" target="_blank" rel="noopener" class="social-link">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M3 3.5L13.5 12 3 20.5V3.5z"/></svg>
+            Play Store
+          </a>
+          <a href="https://wa.me/18295420292" target="_blank" rel="noopener" class="social-link">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="#25D366"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            WhatsApp
+          </a>
+          <a href="mailto:santo2910@hotmail.com" class="social-link">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 7l10 7 10-7"/></svg>
+            Email
+          </a>
+        </div>
+      </div>
+      <div class="fade-in delay-1">
+        <div class="badge">Sobre mí</div>
+        <h2>Hola, soy <span class="text-primary">Santo Montilla</span></h2>
+        <div style="margin-top:1.2rem;display:flex;flex-direction:column;gap:0.9rem;color:var(--muted);">
+          <p>Soy desarrollador de software y emprendedor digital basado en <strong style="color:var(--text)">Santo Domingo, República Dominicana</strong>. Con más de 8 años construyendo soluciones digitales, me especializo en automatización inteligente, desarrollo de apps móviles y software a medida.</p>
+          <p>Fundé <strong style="color:var(--primary)">AutoContent AI Agency</strong> para democratizar el marketing de contenidos en América Latina usando lo último en inteligencia artificial — mi stack principal es <strong style="color:var(--text)">n8n + Gemini AI + Google Cloud</strong>. Creo agentes que trabajan 24/7 mientras tú te enfocas en lo que importa.</p>
+          <p>También desarrollo aplicaciones Android publicadas en <strong style="color:var(--text)">Google Play Store</strong>, sistemas web con React y Node.js, e integraciones complejas con APIs. Si tienes una idea, tengo las herramientas para convertirla en realidad.</p>
+        </div>
+        <p style="font-size:0.72rem;color:var(--muted);font-weight:600;text-transform:uppercase;letter-spacing:0.08em;margin-top:1.5rem;margin-bottom:0.6rem">Stack tecnológico</p>
+        <div class="skills-row">
+          <span class="tag-chip">n8n Automation</span><span class="tag-chip">Gemini AI</span><span class="tag-chip">React</span><span class="tag-chip">Node.js</span><span class="tag-chip">Python</span><span class="tag-chip">Google Cloud</span><span class="tag-chip">Firebase</span><span class="tag-chip">Android Dev</span><span class="tag-chip">REST APIs</span><span class="tag-chip">Blogger API</span><span class="tag-chip">RSS Systems</span><span class="tag-chip">Workflow Design</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════ SERVICES ══════════ -->
+<section id="servicios" class="section">
+  <div class="container">
+    <div class="section-title">
+      <div class="badge">Servicios</div>
+      <h2>Lo que puedo hacer <span class="text-primary">por tu negocio</span></h2>
+      <p>Desde automatización de contenido hasta apps móviles — soluciones completas en un solo lugar.</p>
+    </div>
+    <div class="grid-2">
+      <div class="card service-card fade-in">
+        <div class="service-tag">Automatización</div>
+        <h3>Agencia de Contenido AI</h3>
+        <p style="color:var(--muted);font-size:0.85rem;margin-top:6px;">Agentes n8n + Gemini AI que publican contenido diario en blogs, redes sociales y newsletters — completamente automatizado.</p>
+        <div class="service-chips"><span class="tag-chip">Blog automático</span><span class="tag-chip">Redes sociales</span><span class="tag-chip">Newsletter</span><span class="tag-chip">Reportes</span></div>
+        <a href="#precios" onclick="nav(event,'precios')" class="service-btn">Ver planes →</a>
+      </div>
+      <div class="card service-card fade-in delay-1">
+        <div class="service-tag">Apps Móviles</div>
+        <h3>Desarrollo de Aplicaciones</h3>
+        <p style="color:var(--muted);font-size:0.85rem;margin-top:6px;">Apps Android nativas y PWA publicadas en Google Play Store. Desde apps de negocio hasta herramientas de productividad.</p>
+        <div class="service-chips"><span class="tag-chip">Android nativo</span><span class="tag-chip">Google Play</span><span class="tag-chip">PWA</span><span class="tag-chip">API integrations</span></div>
+        <a href="https://wa.me/18295420292?text=Hola%20Santo%2C%20me%20interesa%20desarrollar%20una%20app." target="_blank" rel="noopener" class="service-btn">Hablar por WhatsApp →</a>
+      </div>
+      <div class="card service-card fade-in delay-1">
+        <div class="service-tag">Software</div>
+        <h3>Software a Medida</h3>
+        <p style="color:var(--muted);font-size:0.85rem;margin-top:6px;">Sistemas web, dashboards, CRM/ERP, integraciones API y automatizaciones de workflow para empresas de cualquier tamaño.</p>
+        <div class="service-chips"><span class="tag-chip">React + Node.js</span><span class="tag-chip">Firebase</span><span class="tag-chip">REST APIs</span><span class="tag-chip">Google Cloud</span></div>
+        <a href="https://wa.me/18295420292?text=Hola%20Santo%2C%20necesito%20un%20software%20a%20medida." target="_blank" rel="noopener" class="service-btn">Solicitar cotización →</a>
+      </div>
+      <div class="card service-card fade-in delay-2">
+        <div class="service-tag">Agentes AI</div>
+        <h3>Agentes de Automatización</h3>
+        <p style="color:var(--muted);font-size:0.85rem;margin-top:6px;">Workflows n8n personalizados para automatizar cualquier proceso de tu empresa — desde CRM hasta publicación de contenido.</p>
+        <div class="service-chips"><span class="tag-chip">n8n workflows</span><span class="tag-chip">Gemini AI</span><span class="tag-chip">Webhooks</span><span class="tag-chip">Multi-API</span></div>
+        <a href="https://wa.me/18295420292?text=Hola%20Santo%2C%20quiero%20automatizar%20procesos%20con%20n8n." target="_blank" rel="noopener" class="service-btn">Consultar proyecto →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════ PROJECTS ════════════ -->
+<section id="proyectos" class="section section-alt">
+  <div class="container">
+    <div class="proj-header">
+      <div>
+        <div class="badge">Portafolio</div>
+        <h2>Proyectos <span class="text-primary">destacados</span></h2>
+      </div>
+      <button class="add-project-btn" onclick="toggleUploadForm()">
+        <svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M8 2v12M2 8h12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        Agregar proyecto
+      </button>
+    </div>
+
+    <div id="upload-form-wrap">
+      <h3 style="margin-bottom:1.2rem;font-size:0.95rem">Publicar nuevo proyecto</h3>
+      <form id="upload-form" onsubmit="publishProject(event)">
+        <div class="form-grid">
+          <div class="form-group">
+            <label>Nombre del proyecto *</label>
+            <input type="text" id="proj-name" placeholder="Ej: Mi App de Ventas" required />
+          </div>
+          <div class="form-group">
+            <label>Categoría</label>
+            <select id="proj-cat">
+              <option>Web</option><option>Android</option><option>Automatización</option><option>AI</option><option>Software</option><option>API</option><option>Otro</option>
+            </select>
+          </div>
+          <div class="form-group form-full">
+            <label>Descripción *</label>
+            <textarea id="proj-desc" rows="3" placeholder="Describe qué hace el proyecto, las tecnologías usadas y el impacto..." required></textarea>
+          </div>
+          <div class="form-group">
+            <label>Tags (separados por coma)</label>
+            <input type="text" id="proj-tags" placeholder="React, Node.js, Firebase" />
+          </div>
+          <div class="form-group">
+            <label>URL del proyecto</label>
+            <input type="url" id="proj-url" placeholder="https://tu-proyecto.com" />
+          </div>
+          <div class="form-actions">
+            <button type="button" class="btn-cancel" onclick="toggleUploadForm()">Cancelar</button>
+            <button type="submit" class="btn-publish" id="publish-btn">Publicar proyecto</button>
+          </div>
+        </div>
+      </form>
+    </div>
+
+    <div class="grid-3" id="projects-grid">
+      <div class="card project-card fade-in">
+        <div class="proj-meta"><span class="proj-cat">Automatización</span><div class="proj-status"><div class="status-dot" style="background:#00C896"></div>live</div></div>
+        <h3>AutoContent AI</h3>
+        <p style="color:var(--muted);font-size:0.82rem;margin-top:6px;flex:1">Agencia de automatización de contenido usando n8n + Gemini AI. Publica en blogs, redes sociales y newsletters automáticamente.</p>
+        <div class="proj-tags"><span class="tag-chip">n8n</span><span class="tag-chip">Gemini AI</span><span class="tag-chip">Firebase</span></div>
+      </div>
+      <div class="card project-card fade-in delay-1">
+        <div class="proj-meta"><span class="proj-cat">Android</span><div class="proj-status"><div class="status-dot" style="background:#00C896"></div>live</div></div>
+        <h3>Apps en Play Store</h3>
+        <p style="color:var(--muted);font-size:0.82rem;margin-top:6px;flex:1">Portafolio de aplicaciones Android publicadas en Google Play Store con miles de descargas acumuladas.</p>
+        <div class="proj-tags"><span class="tag-chip">Android</span><span class="tag-chip">Kotlin</span><span class="tag-chip">Google Play</span></div>
+        <a href="https://play.google.com/store/apps/dev?id=4890067775081898615" target="_blank" rel="noopener" class="proj-link">Ver en Play Store →</a>
+      </div>
+      <div class="card project-card fade-in delay-2">
+        <div class="proj-meta"><span class="proj-cat">Automatización</span><div class="proj-status"><div class="status-dot" style="background:#00C896"></div>live</div></div>
+        <h3>RSS Feed Aggregator</h3>
+        <p style="color:var(--muted);font-size:0.82rem;margin-top:6px;flex:1">Sistema de agregación de feeds RSS con distribución automática de contenido a múltiples plataformas.</p>
+        <div class="proj-tags"><span class="tag-chip">RSS</span><span class="tag-chip">n8n</span><span class="tag-chip">Blogger API</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════ HOW IT WORKS ══════════════ -->
+<section id="como-funciona" class="section">
+  <div class="container">
+    <div class="section-title">
+      <div class="badge">El proceso</div>
+      <h2>Contenido en <span class="text-primary">piloto automático</span> en 3 pasos</h2>
+      <p>Sin curva de aprendizaje. Sin trabajo técnico de tu parte. Solo resultados.</p>
+    </div>
+    <div class="steps-wrap">
+      <div class="steps-line"></div>
+      <div class="step-row fade-in">
+        <div class="step-num">01</div>
+        <div class="step-card">
+          <h3>Onboarding en 48 hrs</h3>
+          <p style="color:var(--muted);font-size:0.85rem;margin-top:6px">Definimos tu industria, tono de voz, audiencia y objetivos. Una llamada de 30 minutos es todo lo que necesitamos.</p>
+          <div class="step-chips"><span class="tag-chip">Industria</span><span class="tag-chip">Tono</span><span class="tag-chip">Audiencia</span><span class="tag-chip">Objetivos</span></div>
+        </div>
+      </div>
+      <div class="step-row fade-in delay-1">
+        <div class="step-num">02</div>
+        <div class="step-card">
+          <h3>Configuramos tu Agente AI</h3>
+          <p style="color:var(--muted);font-size:0.85rem;margin-top:6px">Activamos tu flujo personalizado en n8n conectado a Gemini AI. Tu agente aprende de tu negocio y genera contenido auténtico.</p>
+          <div class="step-chips"><span class="tag-chip">n8n Workflow</span><span class="tag-chip">Gemini AI</span><span class="tag-chip">Personalización</span></div>
+        </div>
+      </div>
+      <div class="step-row fade-in delay-2">
+        <div class="step-num">03</div>
+        <div class="step-card">
+          <h3>Contenido diario automático</h3>
+          <p style="color:var(--muted);font-size:0.85rem;margin-top:6px">Publicamos por ti, todos los días. Blogs, posts en Instagram, LinkedIn, Facebook y newsletters — cada pieza adaptada a tu industria.</p>
+          <div class="step-chips"><span class="tag-chip">Blog</span><span class="tag-chip">Instagram</span><span class="tag-chip">LinkedIn</span><span class="tag-chip">Facebook</span><span class="tag-chip">Newsletter</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════ PRICING ══════════════ -->
+<section id="precios" class="section section-alt">
+  <div class="container">
+    <div class="section-title">
+      <div class="badge">Precios</div>
+      <h2>Planes simples, <span class="text-primary">sin contratos</span></h2>
+      <p>Cancela cuando quieras. Empieza cuando quieras.</p>
+    </div>
+    <div class="pricing-grid">
+      <div class="pricing-card fade-in">
+        <h3>Básico</h3>
+        <p style="color:var(--muted);font-size:0.78rem;margin-top:4px">Perfecto para comenzar</p>
+        <div style="margin-top:1rem"><span class="price-val">$200</span><span class="price-period">/mes</span></div>
+        <div class="price-setup">Setup $400 único</div>
+        <ul class="price-features">
+          <li class="price-feature"><span class="price-check">✓</span> 5 posts por semana</li>
+          <li class="price-feature"><span class="price-check">✓</span> 2 plataformas</li>
+          <li class="price-feature"><span class="price-check">✓</span> Blog incluido</li>
+          <li class="price-feature"><span class="price-check">✓</span> Reportes mensuales</li>
+          <li class="price-feature"><span class="price-check">✓</span> Soporte por email</li>
+        </ul>
+        <a href="https://wa.me/18295420292?text=Hola%20Santo%2C%20me%20interesa%20el%20plan%20B%C3%A1sico." target="_blank" rel="noopener" class="price-btn outline">Empezar ahora</a>
+      </div>
+      <div class="pricing-card featured fade-in delay-1">
+        <div class="pricing-badge">Más popular</div>
+        <h3>Pro</h3>
+        <p style="color:var(--muted);font-size:0.78rem;margin-top:4px">El más elegido por pymes</p>
+        <div style="margin-top:1rem"><span class="price-val accent">$350</span><span class="price-period">/mes</span></div>
+        <div class="price-setup">Setup $600 único</div>
+        <ul class="price-features">
+          <li class="price-feature"><span class="price-check">✓</span> 10 posts por semana</li>
+          <li class="price-feature"><span class="price-check">✓</span> 4 plataformas</li>
+          <li class="price-feature"><span class="price-check">✓</span> Blog incluido</li>
+          <li class="price-feature"><span class="price-check">✓</span> Analytics avanzado</li>
+          <li class="price-feature"><span class="price-check">✓</span> Reportes quincenales</li>
+          <li class="price-feature"><span class="price-check">✓</span> Soporte prioritario</li>
+        </ul>
+        <a href="https://wa.me/18295420292?text=Hola%20Santo%2C%20me%20interesa%20el%20plan%20Pro." target="_blank" rel="noopener" class="price-btn filled">Empezar ahora</a>
+      </div>
+      <div class="pricing-card fade-in delay-2">
+        <h3>Enterprise</h3>
+        <p style="color:var(--muted);font-size:0.78rem;margin-top:4px">Para negocios en escala</p>
+        <div style="margin-top:1rem"><span class="price-val">$600</span><span class="price-period">/mes</span></div>
+        <div class="price-setup">Setup $1,000 único</div>
+        <ul class="price-features">
+          <li class="price-feature"><span class="price-check">✓</span> Posts ilimitados</li>
+          <li class="price-feature"><span class="price-check">✓</span> 6+ plataformas</li>
+          <li class="price-feature"><span class="price-check">✓</span> Blog incluido</li>
+          <li class="price-feature"><span class="price-check">✓</span> Analytics en tiempo real</li>
+          <li class="price-feature"><span class="price-check">✓</span> Manager dedicado</li>
+          <li class="price-feature"><span class="price-check">✓</span> SLA garantizado</li>
+        </ul>
+        <a href="https://wa.me/18295420292?text=Hola%20Santo%2C%20me%20interesa%20el%20plan%20Enterprise." target="_blank" rel="noopener" class="price-btn outline">Contactar</a>
+      </div>
+    </div>
+    <p style="text-align:center;font-size:0.72rem;color:var(--muted);margin-top:2rem">* Precios en USD. Todos los planes incluyen 2 semanas de prueba gratuita.</p>
+  </div>
+</section>
+
+<!-- ═════════════════════════════════ FAQ ══════════════ -->
+<section id="faq" class="section">
+  <div class="container">
+    <div class="section-title">
+      <div class="badge">FAQ</div>
+      <h2>Preguntas <span class="text-primary">frecuentes</span></h2>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item">
+        <button class="faq-btn" onclick="toggleFaq(this)">
+          <span class="faq-q">¿Cómo se adapta el contenido a mi industria?</span>
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer"><p>Durante el onboarding, recopilamos información detallada sobre tu negocio: industria, servicios, público objetivo, tono de comunicación y competidores. Con esto, configuramos Gemini AI con un prompt personalizado para tu marca.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-btn" onclick="toggleFaq(this)">
+          <span class="faq-q">¿Necesito darles acceso a mis redes sociales?</span>
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer"><p>Sí, pero de forma segura. Utilizamos tokens de API oficiales de cada plataforma. Tus contraseñas nunca son compartidas. Puedes revocar el acceso en cualquier momento desde tu configuración.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-btn" onclick="toggleFaq(this)">
+          <span class="faq-q">¿Puedo cancelar en cualquier momento?</span>
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer"><p>Absolutamente. No tenemos contratos anuales ni cargos de cancelación. Creemos que debemos ganarnos tu continuidad cada mes con resultados reales.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-btn" onclick="toggleFaq(this)">
+          <span class="faq-q">¿Cuánto tarda el setup inicial?</span>
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer"><p>El setup completo toma entre 48 y 72 horas hábiles. Esto incluye la llamada de incorporación, configuración del flujo n8n, personalización en Gemini AI y publicación del primer contenido de prueba.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-btn" onclick="toggleFaq(this)">
+          <span class="faq-q">¿El contenido lo reviso antes de publicar?</span>
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer"><p>Por defecto el sistema publica automáticamente. Sin embargo, si prefieres control editorial, configuramos un flujo de aprobación donde recibes el contenido 24 hrs antes por WhatsApp para aprobar o editar.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-btn" onclick="toggleFaq(this)">
+          <span class="faq-q">¿También desarrollan apps y software a medida?</span>
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer"><p>Sí. Además de la agencia de contenido, Santo Montilla ofrece desarrollo de apps Android, sistemas web (React + Node.js), software empresarial y agentes de automatización n8n personalizados. Contáctanos por WhatsApp para una cotización sin costo.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════ CTA ══════════════ -->
+<section id="cta-section">
+  <div class="container">
+    <div class="badge" style="background:rgba(15,17,23,0.15);border-color:rgba(15,17,23,0.2);color:#0F1117">Contacto directo</div>
+    <h2>¿Listo para automatizar tu negocio?</h2>
+    <p>Escríbeme directamente por WhatsApp o email — respondo en menos de 2 horas.</p>
+    <div class="cta-btns">
+      <a href="https://wa.me/18295420292?text=Hola%20Santo%2C%20vi%20tu%20portfolio%20y%20quiero%20m%C3%A1s%20informaci%C3%B3n." target="_blank" rel="noopener" class="cta-btn-dark">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="#25D366"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        Escribir por WhatsApp
+      </a>
+      <a href="mailto:santo2910@hotmail.com?subject=Consulta%20de%20servicios" class="cta-btn-light">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0F1117" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 7l10 7 10-7"/></svg>
+        Enviar email
+      </a>
+    </div>
+    <div class="cta-badges">
+      <span>🚀 Setup en 72 hrs</span><span>🔄 Sin contratos</span><span>💬 Soporte en español</span><span>🌎 LATAM + USA</span>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════ FOOTER ══════════════ -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo-wrap">
+          <svg width="26" height="26" viewBox="0 0 32 32" fill="none"><rect width="32" height="32" rx="8" fill="#00C896" fill-opacity="0.12"/><path d="M9 24L16 9L23 24" stroke="#00C896" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M11.5 19L20.5 19" stroke="#00C896" stroke-width="2.5" stroke-linecap="round"/><circle cx="16" cy="9" r="2" fill="#00C896"/></svg>
+          <div><div style="font-weight:700;font-size:0.85rem;color:var(--text)">AutoContent</div><div style="font-size:0.5rem;font-weight:600;color:var(--primary);letter-spacing:0.12em">AI AGENCY</div></div>
+        </div>
+        <p class="footer-desc">Automatización de contenido AI + desarrollo de apps y software. Fundado por <strong style="color:var(--text)">Santo Montilla</strong> desde Santo Domingo, RD.</p>
+        <div class="footer-available"><span class="pulse-dot" style="width:7px;height:7px;border-radius:50%;background:var(--primary);display:inline-block"></span>Disponible para proyectos</div>
+      </div>
+      <div class="footer-col">
+        <h4>Navegación</h4>
+        <ul>
+          <li><button onclick="scrollTo('sobre-mi')">Sobre mí</button></li>
+          <li><button onclick="scrollTo('servicios')">Servicios</button></li>
+          <li><button onclick="scrollTo('proyectos')">Proyectos</button></li>
+          <li><button onclick="scrollTo('precios')">Precios</button></li>
+          <li><button onclick="scrollTo('faq')">FAQ</button></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contacto</h4>
+        <ul>
+          <li><a href="mailto:santo2910@hotmail.com" class="footer-contact-item"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 7l10 7 10-7"/></svg>santo2910@hotmail.com</a></li>
+          <li><a href="https://wa.me/18295420292" target="_blank" rel="noopener" class="footer-contact-item"><svg width="12" height="12" viewBox="0 0 24 24" fill="#25D366"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>+1 829-542-0292</a></li>
+          <li><a href="https://www.linkedin.com/in/santo-montilla-784b28184" target="_blank" rel="noopener" class="footer-contact-item"><svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>LinkedIn</a></li>
+          <li><a href="https://play.google.com/store/apps/dev?id=4890067775081898615" target="_blank" rel="noopener" class="footer-contact-item"><svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M3 3.5L13.5 12 3 20.5V3.5z"/></svg>Google Play Store</a></li>
+          <li><span class="footer-contact-item" style="font-size:0.78rem;color:var(--muted)">Santo Domingo, RD</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Santo Montilla · AutoContent AI Agency · Santo Domingo, RD</p>
+      <p>Powered by n8n + Gemini AI</p>
+    </div>
+  </div>
+</footer>
+
+<!-- ══════════════════════ WHATSAPP FLOAT ══════════════ -->
+<div id="wa-chat">
+  <div class="wa-chat-header">
+    <div class="wa-avatar">SM</div>
+    <div>
+      <div class="wa-name">Santo Montilla</div>
+      <div class="wa-status"><div class="wa-status-dot"></div>En línea</div>
+    </div>
+    <button class="wa-close" onclick="toggleWaChat()">✕</button>
+  </div>
+  <div class="wa-messages" id="wa-messages">
+    <div class="wa-bubble"><p>¡Hola! 👋 Soy el asistente de Santo Montilla. ¿En qué puedo ayudarte hoy?</p></div>
+    <div class="wa-bubble"><p>¿Te interesa alguno de estos servicios?</p></div>
+    <div class="wa-replies">
+      <button class="wa-reply-btn" onclick="waReply('🤖 Automatización de contenido','Hola Santo, me interesa la automatización de contenido.')">🤖 Automatización de contenido</button>
+      <button class="wa-reply-btn" onclick="waReply('📱 Desarrollo de app','Hola Santo, necesito desarrollar una app móvil.')">📱 Desarrollo de app</button>
+      <button class="wa-reply-btn" onclick="waReply('💻 Software a medida','Hola Santo, quiero un software personalizado.')">💻 Software a medida</button>
+      <button class="wa-reply-btn" onclick="waReply('💬 Hablar directamente','Hola Santo, vi tu portfolio y quiero hablar contigo.')">💬 Hablar con Santo directamente</button>
+    </div>
+  </div>
+  <div class="wa-input-row">
+    <input class="wa-input" id="wa-input" type="text" placeholder="Escribe un mensaje..." onkeydown="waSend(event)" />
+    <button class="wa-send" onclick="waSendBtn()">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="white"><path d="M2 21l21-9L2 3v7l15 2-15 2v7z"/></svg>
+    </button>
+  </div>
+</div>
+<button id="wa-fab" onclick="toggleWaChat()" aria-label="Chat por WhatsApp">
+  <div class="wa-ring"></div>
+  <svg width="26" height="26" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+</button>
+
+<!-- Toast -->
+<div id="toast"></div>
+
+<script>
+// ─── SCROLL REVEAL ───
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+}, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' });
+document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+
+// ─── NAVBAR SCROLL ───
+const navbar = document.getElementById('navbar');
+window.addEventListener('scroll', () => {
+  navbar.classList.toggle('scrolled', window.scrollY > 20);
+});
+
+// ─── SMOOTH SCROLL ───
+function scrollTo(id) {
+  document.getElementById(id)?.scrollIntoView({ behavior: 'smooth' });
+}
+function nav(e, id) {
+  e.preventDefault();
+  scrollTo(id);
+  document.getElementById('mobile-menu').style.display = 'none';
+}
+
+// ─── MOBILE MENU ───
+let menuOpen = false;
+function toggleMobileMenu() {
+  menuOpen = !menuOpen;
+  const m = document.getElementById('mobile-menu');
+  m.style.display = menuOpen ? 'block' : 'none';
+}
+
+// ─── FAQ ACCORDION ───
+function toggleFaq(btn) {
+  const item = btn.parentElement;
+  const isOpen = item.classList.contains('open');
+  document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+  if (!isOpen) item.classList.add('open');
+}
+
+// ─── UPLOAD FORM ───
+let formOpen = false;
+function toggleUploadForm() {
+  formOpen = !formOpen;
+  document.getElementById('upload-form-wrap').classList.toggle('open', formOpen);
+  if (formOpen) document.getElementById('upload-form-wrap').scrollIntoView({ behavior: 'smooth', block: 'center' });
+}
+
+function publishProject(e) {
+  e.preventDefault();
+  const name   = document.getElementById('proj-name').value.trim();
+  const cat    = document.getElementById('proj-cat').value;
+  const desc   = document.getElementById('proj-desc').value.trim();
+  const tags   = document.getElementById('proj-tags').value.split(',').map(t => t.trim()).filter(Boolean);
+  const url    = document.getElementById('proj-url').value.trim();
+  if (!name || !desc) return;
+
+  const btn = document.getElementById('publish-btn');
+  btn.textContent = 'Publicando...';
+  btn.disabled = true;
+
+  setTimeout(() => {
+    const grid = document.getElementById('projects-grid');
+    const card = document.createElement('div');
+    card.className = 'card project-card fade-in visible';
+    card.innerHTML = `
+      <div class="proj-meta">
+        <span class="proj-cat">${cat}</span>
+        <div class="proj-status"><div class="status-dot" style="background:#00C896"></div>live</div>
+      </div>
+      <h3>${name}</h3>
+      <p style="color:var(--muted);font-size:0.82rem;margin-top:6px;flex:1">${desc}</p>
+      <div class="proj-tags">${tags.map(t => `<span class="tag-chip">${t}</span>`).join('')}</div>
+      ${url ? `<a href="${url}" target="_blank" rel="noopener" class="proj-link">Ver proyecto →</a>` : ''}
+    `;
+    grid.prepend(card);
+    document.getElementById('upload-form').reset();
+    toggleUploadForm();
+    btn.textContent = 'Publicar proyecto';
+    btn.disabled = false;
+    showToast(`✓ "${name}" publicado en tu portafolio`);
+  }, 600);
+}
+
+// ─── WHATSAPP CHAT ───
+let waOpen = false;
+function toggleWaChat() {
+  waOpen = !waOpen;
+  document.getElementById('wa-chat').classList.toggle('open', waOpen);
+}
+function waReply(label, msg) {
+  window.open(`https://wa.me/18295420292?text=${encodeURIComponent(msg)}`, '_blank');
+}
+function waSend(e) {
+  if (e.key !== 'Enter') return;
+  const val = document.getElementById('wa-input').value.trim();
+  if (!val) return;
+  window.open(`https://wa.me/18295420292?text=${encodeURIComponent(val)}`, '_blank');
+  document.getElementById('wa-input').value = '';
+}
+function waSendBtn() {
+  const val = document.getElementById('wa-input').value.trim();
+  if (!val) return;
+  window.open(`https://wa.me/18295420292?text=${encodeURIComponent(val)}`, '_blank');
+  document.getElementById('wa-input').value = '';
+}
+
+// ─── TOAST ───
+function showToast(msg) {
+  const t = document.getElementById('toast');
+  t.textContent = msg;
+  t.classList.add('show');
+  setTimeout(() => t.classList.remove('show'), 3200);
+}
+</script>
+</body>
+</html>
