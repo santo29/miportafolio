@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Santo Montilla — AutoContent AI Agency & Developer. Automatización de contenido con AI, desarrollo de apps Android y software a medida. Santo Domingo, RD." />
+  <meta name="description" content="Santo Montilla — AutoContent AI Agency & Developer. Automatización de contenido con AI, desarrollo de apps Android y software a medida con IA." />
   <meta property="og:title" content="Santo Montilla — AutoContent AI Agency" />
   <meta property="og:description" content="Tu negocio publicando contenido todos los días, en piloto automático." />
   <meta property="og:type" content="website" />
@@ -475,7 +475,7 @@
   <div class="container">
     <div class="hero-layout">
       <div>
-        <div class="badge fade-in"><span class="dot pulse-dot"></span>Powered by n8n + Gemini AI · Santo Domingo, RD</div>
+        <div class="badge fade-in"><span class="dot pulse-dot"></span>n8n · Agentes de IA · Python · React</div>
         <h1 class="fade-in delay-1">Tu negocio publicando <span class="text-primary">contenido</span> todos los días, en piloto automático</h1>
         <p style="color:var(--muted);font-size:1.05rem;margin-top:1.2rem;" class="fade-in delay-2">Automatizamos la creación y publicación de contenido para tu empresa. Blogs, redes sociales y newsletters — sin que muevas un dedo.</p>
         <div class="hero-btns fade-in delay-3">
@@ -554,13 +554,13 @@
         <div class="badge">Sobre mí</div>
         <h2>Hola, soy <span class="text-primary">Santo Montilla</span></h2>
         <div style="margin-top:1.2rem;display:flex;flex-direction:column;gap:0.9rem;color:var(--muted);">
-          <p>Soy desarrollador de software y emprendedor digital basado en <strong style="color:var(--text)">Santo Domingo, República Dominicana</strong>. Con más de 8 años construyendo soluciones digitales, me especializo en automatización inteligente, desarrollo de apps móviles y software a medida.</p>
-          <p>Fundé <strong style="color:var(--primary)">AutoContent AI Agency</strong> para democratizar el marketing de contenidos en América Latina usando lo último en inteligencia artificial — mi stack principal es <strong style="color:var(--text)">n8n + Gemini AI + Google Cloud</strong>. Creo agentes que trabajan 24/7 mientras tú te enfocas en lo que importa.</p>
+          <p>Soy desarrollador de software y especialista en <strong style="color:var(--text)">automatización con Inteligencia Artificial</strong>. Desde 2019 construyo y publico mis propios productos: un marketplace en producción, un estudio de video con IA de código abierto, una app de streaming multiplataforma y apps Android. Antes trabajé 10 años en operaciones del mercado de valores.</p>
+          <p>Fundé <strong style="color:var(--primary)">AutoContent AI Agency</strong> para democratizar el marketing de contenidos en América Latina usando lo último en inteligencia artificial — mi stack principal es <strong style="color:var(--text)">n8n + agentes de IA (Claude, Gemini, OpenAI) + Python</strong>. Creo agentes que trabajan 24/7 mientras tú te enfocas en lo que importa.</p>
           <p>También desarrollo aplicaciones Android publicadas en <strong style="color:var(--text)">Google Play Store</strong>, sistemas web con React y Node.js, e integraciones complejas con APIs. Si tienes una idea, tengo las herramientas para convertirla en realidad.</p>
         </div>
         <p style="font-size:0.72rem;color:var(--muted);font-weight:600;text-transform:uppercase;letter-spacing:0.08em;margin-top:1.5rem;margin-bottom:0.6rem">Stack tecnológico</p>
         <div class="skills-row">
-          <span class="tag-chip">n8n Automation</span><span class="tag-chip">Gemini AI</span><span class="tag-chip">React</span><span class="tag-chip">Node.js</span><span class="tag-chip">Python</span><span class="tag-chip">Google Cloud</span><span class="tag-chip">Firebase</span><span class="tag-chip">Android Dev</span><span class="tag-chip">REST APIs</span><span class="tag-chip">Blogger API</span><span class="tag-chip">RSS Systems</span><span class="tag-chip">Workflow Design</span>
+          <span class="tag-chip">n8n</span><span class="tag-chip">Agentes de IA</span><span class="tag-chip">MCP</span><span class="tag-chip">Claude API</span><span class="tag-chip">Gemini AI</span><span class="tag-chip">Python</span><span class="tag-chip">FFmpeg</span><span class="tag-chip">React</span><span class="tag-chip">React Native</span><span class="tag-chip">Electron</span><span class="tag-chip">Node.js</span><span class="tag-chip">Firebase</span><span class="tag-chip">Supabase</span><span class="tag-chip">REST APIs</span>
         </div>
       </div>
     </div>
@@ -616,65 +616,74 @@
         <div class="badge">Portafolio</div>
         <h2>Proyectos <span class="text-primary">destacados</span></h2>
       </div>
-      <button class="add-project-btn" onclick="toggleUploadForm()">
-        <svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M8 2v12M2 8h12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
-        Agregar proyecto
-      </button>
-    </div>
-
-    <div id="upload-form-wrap">
-      <h3 style="margin-bottom:1.2rem;font-size:0.95rem">Publicar nuevo proyecto</h3>
-      <form id="upload-form" onsubmit="publishProject(event)">
-        <div class="form-grid">
-          <div class="form-group">
-            <label>Nombre del proyecto *</label>
-            <input type="text" id="proj-name" placeholder="Ej: Mi App de Ventas" required />
-          </div>
-          <div class="form-group">
-            <label>Categoría</label>
-            <select id="proj-cat">
-              <option>Web</option><option>Android</option><option>Automatización</option><option>AI</option><option>Software</option><option>API</option><option>Otro</option>
-            </select>
-          </div>
-          <div class="form-group form-full">
-            <label>Descripción *</label>
-            <textarea id="proj-desc" rows="3" placeholder="Describe qué hace el proyecto, las tecnologías usadas y el impacto..." required></textarea>
-          </div>
-          <div class="form-group">
-            <label>Tags (separados por coma)</label>
-            <input type="text" id="proj-tags" placeholder="React, Node.js, Firebase" />
-          </div>
-          <div class="form-group">
-            <label>URL del proyecto</label>
-            <input type="url" id="proj-url" placeholder="https://tu-proyecto.com" />
-          </div>
-          <div class="form-actions">
-            <button type="button" class="btn-cancel" onclick="toggleUploadForm()">Cancelar</button>
-            <button type="submit" class="btn-publish" id="publish-btn">Publicar proyecto</button>
-          </div>
-        </div>
-      </form>
+      <a class="add-project-btn" href="https://github.com/santo29" target="_blank" rel="noopener">
+        Ver todo en GitHub →
+      </a>
     </div>
 
     <div class="grid-3" id="projects-grid">
       <div class="card project-card fade-in">
+        <div class="proj-meta"><span class="proj-cat">IA · Video</span><div class="proj-status"><div class="status-dot" style="background:#7c5cff"></div>open source</div></div>
+        <h3>Ráfaga Studio</h3>
+        <p style="color:var(--muted);font-size:0.82rem;margin-top:6px;flex:1">Estudio de video con IA para Windows: escribes una frase y obtienes un video corto terminado (guion, imágenes, voz, subtítulos y montaje). Funciona sin claves de API y trae un servidor MCP con 17 herramientas para dirigirlo desde Claude u otra IA.</p>
+        <div class="proj-tags"><span class="tag-chip">Python</span><span class="tag-chip">FFmpeg</span><span class="tag-chip">MCP</span><span class="tag-chip">Modal</span><span class="tag-chip">Whisper</span></div>
+        <a href="https://github.com/santo29/rafaga-studio" target="_blank" rel="noopener" class="proj-link">Ver en GitHub →</a>
+      </div>
+      <div class="card project-card fade-in delay-1">
+        <div class="proj-meta"><span class="proj-cat">Marketplace</span><div class="proj-status"><div class="status-dot" style="background:#00C896"></div>live</div></div>
+        <h3>KLK Marketplace</h3>
+        <p style="color:var(--muted);font-size:0.82rem;margin-top:6px;flex:1">Marketplace multivendedor en producción con vendedores reales: cada vendedor tiene su propia tienda y publica sus productos. Web y móvil desde una sola base de código.</p>
+        <div class="proj-tags"><span class="tag-chip">React Native Web</span><span class="tag-chip">Expo</span><span class="tag-chip">Firebase</span><span class="tag-chip">TypeScript</span></div>
+        <a href="https://klkmarketplace.com" target="_blank" rel="noopener" class="proj-link">Ver sitio →</a>
+      </div>
+      <div class="card project-card fade-in delay-2">
+        <div class="proj-meta"><span class="proj-cat">Streaming · IA</span><div class="proj-status"><div class="status-dot" style="background:#00C896"></div>v1.9</div></div>
+        <h3>StreamAI Studio</h3>
+        <p style="color:var(--muted);font-size:0.82rem;margin-top:6px;flex:1">App de escritorio para transmitir en vivo a varias plataformas a la vez, con un host de IA que responde el chat de Twitch y Kick, clips automáticos, filtros y canales 24/7. Versión Windows, Android y web.</p>
+        <div class="proj-tags"><span class="tag-chip">Electron</span><span class="tag-chip">WebRTC</span><span class="tag-chip">FFmpeg</span><span class="tag-chip">Firebase</span></div>
+        <a href="https://github.com/santo29/streamai-downloads" target="_blank" rel="noopener" class="proj-link">Descargar →</a>
+      </div>
+      <div class="card project-card fade-in">
+        <div class="proj-meta"><span class="proj-cat">Automatización</span><div class="proj-status"><div class="status-dot" style="background:#00C896"></div>live</div></div>
+        <h3>Curso Gratis de IA (pipeline)</h3>
+        <p style="color:var(--muted);font-size:0.82rem;margin-top:6px;flex:1">Pipeline automatizado que produce cada noche las lecciones en video de un curso de IA, las aloja y prepara su publicación en YouTube y TikTok para aprobarla con un mensaje.</p>
+        <div class="proj-tags"><span class="tag-chip">n8n</span><span class="tag-chip">Agentes de IA</span><span class="tag-chip">Remotion</span><span class="tag-chip">vidIQ API</span></div>
+        <a href="https://github.com/santo29/curso-ia-videos" target="_blank" rel="noopener" class="proj-link">Ver repositorio →</a>
+      </div>
+      <div class="card project-card fade-in delay-1">
+        <div class="proj-meta"><span class="proj-cat">Movilidad</span><div class="proj-status"><div class="status-dot" style="background:#7c5cff"></div>en desarrollo</div></div>
+        <h3>Go Safely</h3>
+        <p style="color:var(--muted);font-size:0.82rem;margin-top:6px;flex:1">App de viajes compartidos y delivery para Android, hecha con Flutter y Firebase.</p>
+        <div class="proj-tags"><span class="tag-chip">Flutter</span><span class="tag-chip">Firebase</span><span class="tag-chip">Android</span></div>
+        <a href="https://github.com/santo29/gosafely" target="_blank" rel="noopener" class="proj-link">Ver repositorio →</a>
+      </div>
+      <div class="card project-card fade-in delay-2">
+        <div class="proj-meta"><span class="proj-cat">Libro · Curso</span><div class="proj-status"><div class="status-dot" style="background:#00C896"></div>publicado</div></div>
+        <h3>Automatiza Todo con n8n y Agentes IA</h3>
+        <p style="color:var(--muted);font-size:0.82rem;margin-top:6px;flex:1">Libro y curso propio que enseña a crear automatizaciones y agentes de IA con n8n, paso a paso, para negocios y creadores.</p>
+        <div class="proj-tags"><span class="tag-chip">n8n</span><span class="tag-chip">Agentes de IA</span><span class="tag-chip">Amazon KDP</span><span class="tag-chip">Gumroad</span></div>
+        
+      </div>
+      <div class="card project-card fade-in">
         <div class="proj-meta"><span class="proj-cat">Automatización</span><div class="proj-status"><div class="status-dot" style="background:#00C896"></div>live</div></div>
         <h3>AutoContent AI</h3>
-        <p style="color:var(--muted);font-size:0.82rem;margin-top:6px;flex:1">Agencia de automatización de contenido usando n8n + Gemini AI. Publica en blogs, redes sociales y newsletters automáticamente.</p>
-        <div class="proj-tags"><span class="tag-chip">n8n</span><span class="tag-chip">Gemini AI</span><span class="tag-chip">Firebase</span></div>
+        <p style="color:var(--muted);font-size:0.82rem;margin-top:6px;flex:1">Sistema de contenido automático con n8n y Gemini AI: genera y publica artículos en blogs y redes sociales todos los días.</p>
+        <div class="proj-tags"><span class="tag-chip">n8n</span><span class="tag-chip">Gemini AI</span><span class="tag-chip">Blogger API</span></div>
+        <a href="https://elfuturo247.com" target="_blank" rel="noopener" class="proj-link">Ver blog →</a>
       </div>
       <div class="card project-card fade-in delay-1">
         <div class="proj-meta"><span class="proj-cat">Android</span><div class="proj-status"><div class="status-dot" style="background:#00C896"></div>live</div></div>
-        <h3>Apps en Play Store</h3>
-        <p style="color:var(--muted);font-size:0.82rem;margin-top:6px;flex:1">Portafolio de aplicaciones Android publicadas en Google Play Store con miles de descargas acumuladas.</p>
-        <div class="proj-tags"><span class="tag-chip">Android</span><span class="tag-chip">Kotlin</span><span class="tag-chip">Google Play</span></div>
+        <h3>Apps en Google Play</h3>
+        <p style="color:var(--muted);font-size:0.82rem;margin-top:6px;flex:1">Apps y juegos Android publicados en Google Play: aprendizaje, juegos de lógica y utilidades.</p>
+        <div class="proj-tags"><span class="tag-chip">Android</span><span class="tag-chip">HTML5</span><span class="tag-chip">Google Play</span></div>
         <a href="https://play.google.com/store/apps/dev?id=4890067775081898615" target="_blank" rel="noopener" class="proj-link">Ver en Play Store →</a>
       </div>
       <div class="card project-card fade-in delay-2">
         <div class="proj-meta"><span class="proj-cat">Automatización</span><div class="proj-status"><div class="status-dot" style="background:#00C896"></div>live</div></div>
         <h3>RSS Feed Aggregator</h3>
-        <p style="color:var(--muted);font-size:0.82rem;margin-top:6px;flex:1">Sistema de agregación de feeds RSS con distribución automática de contenido a múltiples plataformas.</p>
+        <p style="color:var(--muted);font-size:0.82rem;margin-top:6px;flex:1">Agregación de feeds RSS con distribución automática de contenido a varias plataformas.</p>
         <div class="proj-tags"><span class="tag-chip">RSS</span><span class="tag-chip">n8n</span><span class="tag-chip">Blogger API</span></div>
+        
       </div>
     </div>
   </div>
@@ -862,7 +871,7 @@
           <svg width="26" height="26" viewBox="0 0 32 32" fill="none"><rect width="32" height="32" rx="8" fill="#00C896" fill-opacity="0.12"/><path d="M9 24L16 9L23 24" stroke="#00C896" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M11.5 19L20.5 19" stroke="#00C896" stroke-width="2.5" stroke-linecap="round"/><circle cx="16" cy="9" r="2" fill="#00C896"/></svg>
           <div><div style="font-weight:700;font-size:0.85rem;color:var(--text)">AutoContent</div><div style="font-size:0.5rem;font-weight:600;color:var(--primary);letter-spacing:0.12em">AI AGENCY</div></div>
         </div>
-        <p class="footer-desc">Automatización de contenido AI + desarrollo de apps y software. Fundado por <strong style="color:var(--text)">Santo Montilla</strong> desde Santo Domingo, RD.</p>
+        <p class="footer-desc">Automatización de contenido AI + desarrollo de apps y software. Fundado por <strong style="color:var(--text)">Santo Montilla</strong>. Trabajo 100% remoto.</p>
         <div class="footer-available"><span class="pulse-dot" style="width:7px;height:7px;border-radius:50%;background:var(--primary);display:inline-block"></span>Disponible para proyectos</div>
       </div>
       <div class="footer-col">
@@ -882,12 +891,12 @@
           <li><a href="https://wa.me/18295420292" target="_blank" rel="noopener" class="footer-contact-item"><svg width="12" height="12" viewBox="0 0 24 24" fill="#25D366"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>+1 829-542-0292</a></li>
           <li><a href="https://www.linkedin.com/in/santo-montilla-784b28184" target="_blank" rel="noopener" class="footer-contact-item"><svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>LinkedIn</a></li>
           <li><a href="https://play.google.com/store/apps/dev?id=4890067775081898615" target="_blank" rel="noopener" class="footer-contact-item"><svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M3 3.5L13.5 12 3 20.5V3.5z"/></svg>Google Play Store</a></li>
-          <li><span class="footer-contact-item" style="font-size:0.78rem;color:var(--muted)">Santo Domingo, RD</span></li>
+          <li><a href="https://github.com/santo29" target="_blank" rel="noopener" class="footer-contact-item">GitHub</a></li>
         </ul>
       </div>
     </div>
     <div class="footer-bottom">
-      <p>© 2026 Santo Montilla · AutoContent AI Agency · Santo Domingo, RD</p>
+      <p>© 2026 Santo Montilla · AutoContent AI Agency</p>
       <p>Powered by n8n + Gemini AI</p>
     </div>
   </div>
