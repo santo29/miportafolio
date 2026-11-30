@@ -3,11 +3,11 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Santo Montilla — AutoContent AI Agency & Developer. Automatización de contenido con AI, desarrollo de apps Android y software a medida con IA." />
-  <meta property="og:title" content="Santo Montilla — AutoContent AI Agency" />
-  <meta property="og:description" content="Tu negocio publicando contenido todos los días, en piloto automático." />
+  <meta name="description" content="Santo Montilla — Desarrollador de software y especialista en automatización con IA: n8n, agentes de IA, MCP, Python, React y React Native. Proyectos, habilidades y experiencia." />
+  <meta property="og:title" content="Santo Montilla — Desarrollador de Software y Automatización con IA" />
+  <meta property="og:description" content="Portafolio: proyectos en producción, habilidades y experiencia. Disponible para empleo remoto." />
   <meta property="og:type" content="website" />
-  <title>Santo Montilla — AutoContent AI Agency</title>
+  <title>Santo Montilla — Desarrollador de Software y Automatización con IA</title>
   <link rel="preconnect" href="https://api.fontshare.com" crossorigin />
   <link href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700&display=swap" rel="stylesheet" />
   <style>
@@ -281,12 +281,12 @@
       flex-shrink: 0; width: 64px; height: 64px; border-radius: 16px;
       border: 2px solid var(--primary); background: rgba(0,200,150,0.08);
       display: flex; align-items: center; justify-content: center;
-      font-size: 1.4rem; font-weight: 700; color: var(--primary); z-index: 1;
+      font-size: 0.95rem; font-weight: 700; color: var(--primary); z-index: 1;
     }
     .step-card { flex: 1; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 1.5rem; transition: border-color 0.2s; }
     .step-card:hover { border-color: rgba(0,200,150,0.3); }
     .step-chips { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 10px; }
-    @media (max-width: 600px) { .steps-line { display: none; } .step-num { width: 48px; height: 48px; font-size: 1.1rem; } }
+    @media (max-width: 600px) { .steps-line { display: none; } .step-num { width: 48px; height: 48px; font-size: 0.8rem; } }
 
     /* ─── PRICING ─── */
     .pricing-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; align-items: start; }
@@ -434,23 +434,21 @@
     <div class="nav-logo" onclick="scrollTo('hero')">
       <svg width="30" height="30" viewBox="0 0 32 32" fill="none">
         <rect width="32" height="32" rx="8" fill="#00C896" fill-opacity="0.12"/>
-        <path d="M9 24L16 9L23 24" stroke="#00C896" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-        <path d="M11.5 19L20.5 19" stroke="#00C896" stroke-width="2.5" stroke-linecap="round"/>
-        <circle cx="16" cy="9" r="2" fill="#00C896"/>
+        <text x="16" y="21" text-anchor="middle" font-family="Satoshi,system-ui,sans-serif" font-weight="700" font-size="13" fill="#00C896">SM</text>
       </svg>
       <div class="nav-logo-text">
-        <div class="name">AutoContent</div>
-        <div class="sub">AI AGENCY</div>
+        <div class="name">Santo Montilla</div>
+        <div class="sub">SOFTWARE · IA</div>
       </div>
     </div>
     <div class="nav-links">
       <a href="#sobre-mi" onclick="nav(event,'sobre-mi')">Sobre mí</a>
-      <a href="#servicios" onclick="nav(event,'servicios')">Servicios</a>
+      <a href="#habilidades" onclick="nav(event,'habilidades')">Habilidades</a>
       <a href="#proyectos" onclick="nav(event,'proyectos')">Proyectos</a>
-      <a href="#precios" onclick="nav(event,'precios')">Precios</a>
-      <a href="#faq" onclick="nav(event,'faq')">FAQ</a>
+      <a href="#experiencia" onclick="nav(event,'experiencia')">Experiencia</a>
+      <a href="#contacto" onclick="nav(event,'contacto')">Contacto</a>
     </div>
-    <a href="https://wa.me/18295420292" target="_blank" rel="noopener" class="nav-cta">Contratar ahora</a>
+    <a href="mailto:santo2910@hotmail.com?subject=Oportunidad%20de%20empleo" class="nav-cta">Contactar</a>
     <button class="nav-mobile-btn" onclick="toggleMobileMenu()" aria-label="Menú">
       <svg id="menu-icon" width="22" height="22" viewBox="0 0 22 22" fill="none">
         <path d="M3 6h16M3 11h16M3 16h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
@@ -459,12 +457,12 @@
   </div>
   <div class="nav-mobile-menu" id="mobile-menu">
     <button onclick="nav(event,'sobre-mi')">Sobre mí</button>
-    <button onclick="nav(event,'servicios')">Servicios</button>
+    <button onclick="nav(event,'habilidades')">Habilidades</button>
     <button onclick="nav(event,'proyectos')">Proyectos</button>
-    <button onclick="nav(event,'precios')">Precios</button>
-    <button onclick="nav(event,'faq')">FAQ</button>
+    <button onclick="nav(event,'experiencia')">Experiencia</button>
+    <button onclick="nav(event,'contacto')">Contacto</button>
     <div style="padding:0.5rem 1.5rem">
-      <a href="https://wa.me/18295420292" target="_blank" rel="noopener" class="btn-primary" style="justify-content:center;display:flex">Contratar ahora</a>
+      <a href="mailto:santo2910@hotmail.com?subject=Oportunidad%20de%20empleo" class="btn-primary" style="justify-content:center;display:flex">Contactar</a>
     </div>
   </div>
 </nav>
@@ -476,46 +474,46 @@
   <div class="container">
     <div class="hero-layout">
       <div>
-        <div class="badge fade-in"><span class="dot pulse-dot"></span>n8n · Agentes de IA · Python · React</div>
-        <h1 class="fade-in delay-1">Tu negocio publicando <span class="text-primary">contenido</span> todos los días, en piloto automático</h1>
-        <p style="color:var(--muted);font-size:1.05rem;margin-top:1.2rem;" class="fade-in delay-2">Automatizamos la creación y publicación de contenido para tu empresa. Blogs, redes sociales y newsletters — sin que muevas un dedo.</p>
+        <div class="badge fade-in"><span class="dot pulse-dot"></span>Disponible para empleo remoto</div>
+        <h1 class="fade-in delay-1">Desarrollador de software y <span class="text-primary">automatización con IA</span></h1>
+        <p style="color:var(--muted);font-size:1.05rem;margin-top:1.2rem;" class="fade-in delay-2">Construyo productos reales con IA: automatizaciones con n8n, agentes conectados por MCP, apps web y móviles en producción y herramientas de video con Python.</p>
         <div class="hero-btns fade-in delay-3">
-          <a href="https://wa.me/18295420292?text=Hola%20Santo%2C%20quiero%20una%20demo%20gratuita." target="_blank" rel="noopener" class="btn-primary">Solicitar demo gratuita</a>
-          <button class="btn-outline" onclick="scrollTo('como-funciona')">Ver cómo funciona ↓</button>
+          <button class="btn-primary" onclick="scrollTo('proyectos')">Ver proyectos ↓</button>
+          <a href="mailto:santo2910@hotmail.com?subject=Oportunidad%20de%20empleo" class="btn-outline">Contactar</a>
         </div>
         <div class="hero-stats fade-in delay-4">
-          <div class="hero-stat"><div class="val">8+</div><div class="lbl">años exp.</div></div>
+          <div class="hero-stat"><div class="val">2019</div><div class="lbl">desarrollando desde</div></div>
           <div class="hero-divider"></div>
-          <div class="hero-stat"><div class="val">15+</div><div class="lbl">apps publicadas</div></div>
+          <div class="hero-stat"><div class="val">5</div><div class="lbl">productos publicados</div></div>
           <div class="hero-divider"></div>
-          <div class="hero-stat accent"><div class="val">4.9★</div><div class="lbl">Play Store</div></div>
+          <div class="hero-stat accent"><div class="val">10 años</div><div class="lbl">en sector financiero</div></div>
         </div>
       </div>
       <div class="mock-posts fade-in delay-2">
         <div class="mock-card">
-          <div class="mock-header"><div class="mock-icon" style="background:#E1306C20;color:#E1306C">📸</div><span class="mock-platform">Instagram</span><span class="mock-time">Hace 2 min</span></div>
-          <p class="mock-text">5 razones por las que deberías visitar tu dentista este mes 🦷✨</p>
-          <div class="mock-footer">♡ 234 &nbsp; 💬 18<div class="mock-auto"><div class="dot"></div>Auto</div></div>
+          <div class="mock-header"><div class="mock-icon" style="background:#7c5cff20;color:#7c5cff">🎬</div><span class="mock-platform">Ráfaga Studio</span><span class="mock-time">Open source</span></div>
+          <p class="mock-text">Una frase → un video corto terminado. Servidor MCP con 17 herramientas.</p>
+          <div class="mock-footer">Python · FFmpeg · MCP<div class="mock-auto"><div class="dot"></div>Activo</div></div>
         </div>
         <div class="mock-card">
-          <div class="mock-header"><div class="mock-icon" style="background:#0077B520;color:#0077B5">💼</div><span class="mock-platform">LinkedIn</span><span class="mock-time">Hace 15 min</span></div>
-          <p class="mock-text">Cómo aumentamos las ventas un 40% usando contenido consistente...</p>
-          <div class="mock-footer">♡ 89 &nbsp; 💬 7<div class="mock-auto"><div class="dot"></div>Auto</div></div>
+          <div class="mock-header"><div class="mock-icon" style="background:#00C89620;color:#00C896">🛒</div><span class="mock-platform">KLK Marketplace</span><span class="mock-time">En producción</span></div>
+          <p class="mock-text">Marketplace multivendedor con vendedores reales.</p>
+          <div class="mock-footer">React Native Web · Firebase<div class="mock-auto"><div class="dot"></div>Activo</div></div>
         </div>
         <div class="mock-card">
-          <div class="mock-header"><div class="mock-icon" style="background:#00C89620;color:#00C896">✍️</div><span class="mock-platform">Blog</span><span class="mock-time">Hace 1 hr</span></div>
-          <p class="mock-text">Guía definitiva de cuidado dental para adultos mayores | AutoContent AI</p>
-          <div class="mock-footer">♡ 412 &nbsp; 💬 32<div class="mock-auto"><div class="dot"></div>Auto</div></div>
+          <div class="mock-header"><div class="mock-icon" style="background:#F59E0B20;color:#F59E0B">📡</div><span class="mock-platform">StreamAI Studio</span><span class="mock-time">v1.9.0</span></div>
+          <p class="mock-text">Streaming multiplataforma con host de IA para el chat.</p>
+          <div class="mock-footer">Electron · WebRTC<div class="mock-auto"><div class="dot"></div>Activo</div></div>
         </div>
         <div class="mock-card">
-          <div class="mock-header"><div class="mock-icon" style="background:#1877F220;color:#1877F2">👥</div><span class="mock-platform">Facebook</span><span class="mock-time">Hace 3 hrs</span></div>
-          <p class="mock-text">¡Hola a todos! Hoy te contamos sobre el nuevo tratamiento que llegó...</p>
-          <div class="mock-footer">♡ 156 &nbsp; 💬 24<div class="mock-auto"><div class="dot"></div>Auto</div></div>
+          <div class="mock-header"><div class="mock-icon" style="background:#0077B520;color:#0077B5">🤖</div><span class="mock-platform">Curso de IA</span><span class="mock-time">Cada noche</span></div>
+          <p class="mock-text">Pipeline que produce y prepara la publicación de lecciones en video.</p>
+          <div class="mock-footer">n8n · Agentes de IA<div class="mock-auto"><div class="dot"></div>Activo</div></div>
         </div>
         <div class="mock-card">
-          <div class="mock-header"><div class="mock-icon" style="background:#F59E0B20;color:#F59E0B">📧</div><span class="mock-platform">Newsletter</span><span class="mock-time">Hace 6 hrs</span></div>
-          <p class="mock-text">Esta semana en salud dental: tips, novedades y tu recordatorio mensual 💌</p>
-          <div class="mock-footer">📤 8.3k enviados<div class="mock-auto"><div class="dot"></div>Auto</div></div>
+          <div class="mock-header"><div class="mock-icon" style="background:#E1306C20;color:#E1306C">📘</div><span class="mock-platform">Libro n8n</span><span class="mock-time">Publicado</span></div>
+          <p class="mock-text">Automatiza Todo con n8n y Agentes IA.</p>
+          <div class="mock-footer">Amazon KDP · Gumroad<div class="mock-auto"><div class="dot"></div>Activo</div></div>
         </div>
       </div>
     </div>
@@ -557,8 +555,8 @@
         <h2>Hola, soy <span class="text-primary">Santo Montilla</span></h2>
         <div style="margin-top:1.2rem;display:flex;flex-direction:column;gap:0.9rem;color:var(--muted);">
           <p>Soy desarrollador de software y especialista en <strong style="color:var(--text)">automatización con Inteligencia Artificial</strong>. Desde 2019 construyo y publico mis propios productos: un marketplace en producción, un estudio de video con IA de código abierto, una app de streaming multiplataforma y apps Android. Antes trabajé 10 años en operaciones del mercado de valores.</p>
-          <p>Fundé <strong style="color:var(--primary)">AutoContent AI Agency</strong> para democratizar el marketing de contenidos en América Latina usando lo último en inteligencia artificial — mi stack principal es <strong style="color:var(--text)">n8n + agentes de IA (Claude, Gemini, OpenAI) + Python</strong>. Creo agentes que trabajan 24/7 mientras tú te enfocas en lo que importa.</p>
-          <p>También desarrollo aplicaciones Android publicadas en <strong style="color:var(--text)">Google Play Store</strong>, sistemas web con React y Node.js, e integraciones complejas con APIs. Si tienes una idea, tengo las herramientas para convertirla en realidad.</p>
+          <p>Mi fuerte es convertir procesos manuales en sistemas automáticos. Trabajo con <strong style="color:var(--text)">n8n, agentes de IA (Claude, Gemini, OpenAI), MCP y Python</strong>, y llevo los proyectos de la idea a producción: diseño, desarrollo, despliegue y mantenimiento.</p>
+          <p>De mis años en finanzas traigo orden, atención al detalle, cumplimiento de plazos y manejo de información confidencial. Busco sumarme a un equipo <strong style="color:var(--text)">remoto</strong> donde pueda aportar en automatización, IA y desarrollo de producto.</p>
         </div>
         <p style="font-size:0.72rem;color:var(--muted);font-weight:600;text-transform:uppercase;letter-spacing:0.08em;margin-top:1.5rem;margin-bottom:0.6rem">Stack tecnológico</p>
         <div class="skills-row">
@@ -569,42 +567,38 @@
   </div>
 </section>
 
-<!-- ════════════════════════════════ SERVICES ══════════ -->
-<section id="servicios" class="section">
+<!-- ═══════════════════════════════ SKILLS ═══════════ -->
+<section id="habilidades" class="section">
   <div class="container">
     <div class="section-title">
-      <div class="badge">Servicios</div>
-      <h2>Lo que puedo hacer <span class="text-primary">por tu negocio</span></h2>
-      <p>Desde automatización de contenido hasta apps móviles — soluciones completas en un solo lugar.</p>
+      <div class="badge">Habilidades</div>
+      <h2>Lo que <span class="text-primary">sé hacer</span></h2>
+      <p>Las tecnologías que uso a diario en mis proyectos.</p>
     </div>
     <div class="grid-2">
       <div class="card service-card fade-in">
-        <div class="service-tag">Automatización</div>
-        <h3>Agencia de Contenido AI</h3>
-        <p style="color:var(--muted);font-size:0.85rem;margin-top:6px;">Agentes n8n + Gemini AI que publican contenido diario en blogs, redes sociales y newsletters — completamente automatizado.</p>
-        <div class="service-chips"><span class="tag-chip">Blog automático</span><span class="tag-chip">Redes sociales</span><span class="tag-chip">Newsletter</span><span class="tag-chip">Reportes</span></div>
-        <a href="#precios" onclick="nav(event,'precios')" class="service-btn">Ver planes →</a>
+        <div class="service-tag">IA</div>
+        <h3>Automatización y agentes de IA</h3>
+        <p style="color:var(--muted);font-size:0.85rem;margin-top:6px;">Flujos con n8n, agentes y chatbots con LLMs, servidores MCP para que una IA controle herramientas, transcripción con Whisper y generación de contenido.</p>
+        <div class="service-chips"><span class="tag-chip">n8n</span><span class="tag-chip">MCP</span><span class="tag-chip">Claude API</span><span class="tag-chip">Gemini</span><span class="tag-chip">OpenAI</span><span class="tag-chip">Whisper</span></div>
       </div>
       <div class="card service-card fade-in delay-1">
-        <div class="service-tag">Apps Móviles</div>
-        <h3>Desarrollo de Aplicaciones</h3>
-        <p style="color:var(--muted);font-size:0.85rem;margin-top:6px;">Apps Android nativas y PWA publicadas en Google Play Store. Desde apps de negocio hasta herramientas de productividad.</p>
-        <div class="service-chips"><span class="tag-chip">Android nativo</span><span class="tag-chip">Google Play</span><span class="tag-chip">PWA</span><span class="tag-chip">API integrations</span></div>
-        <a href="https://wa.me/18295420292?text=Hola%20Santo%2C%20me%20interesa%20desarrollar%20una%20app." target="_blank" rel="noopener" class="service-btn">Hablar por WhatsApp →</a>
+        <div class="service-tag">Frontend y móvil</div>
+        <h3>Apps web y móviles</h3>
+        <p style="color:var(--muted);font-size:0.85rem;margin-top:6px;">Interfaces web y apps móviles desde una sola base de código, apps de escritorio con Electron y apps Android publicadas en Google Play.</p>
+        <div class="service-chips"><span class="tag-chip">React</span><span class="tag-chip">React Native</span><span class="tag-chip">Expo</span><span class="tag-chip">Electron</span><span class="tag-chip">Flutter</span><span class="tag-chip">HTML/CSS/JS</span></div>
       </div>
       <div class="card service-card fade-in delay-1">
-        <div class="service-tag">Software</div>
-        <h3>Software a Medida</h3>
-        <p style="color:var(--muted);font-size:0.85rem;margin-top:6px;">Sistemas web, dashboards, CRM/ERP, integraciones API y automatizaciones de workflow para empresas de cualquier tamaño.</p>
-        <div class="service-chips"><span class="tag-chip">React + Node.js</span><span class="tag-chip">Firebase</span><span class="tag-chip">REST APIs</span><span class="tag-chip">Google Cloud</span></div>
-        <a href="https://wa.me/18295420292?text=Hola%20Santo%2C%20necesito%20un%20software%20a%20medida." target="_blank" rel="noopener" class="service-btn">Solicitar cotización →</a>
+        <div class="service-tag">Backend y nube</div>
+        <h3>APIs, datos y despliegue</h3>
+        <p style="color:var(--muted);font-size:0.85rem;margin-top:6px;">Integración de APIs REST y webhooks, autenticación y bases de datos, despliegue en la nube y cómputo con GPU bajo demanda.</p>
+        <div class="service-chips"><span class="tag-chip">Python</span><span class="tag-chip">Node.js</span><span class="tag-chip">Firebase</span><span class="tag-chip">Supabase</span><span class="tag-chip">Vercel</span><span class="tag-chip">Railway</span><span class="tag-chip">Modal</span></div>
       </div>
       <div class="card service-card fade-in delay-2">
-        <div class="service-tag">Agentes AI</div>
-        <h3>Agentes de Automatización</h3>
-        <p style="color:var(--muted);font-size:0.85rem;margin-top:6px;">Workflows n8n personalizados para automatizar cualquier proceso de tu empresa — desde CRM hasta publicación de contenido.</p>
-        <div class="service-chips"><span class="tag-chip">n8n workflows</span><span class="tag-chip">Gemini AI</span><span class="tag-chip">Webhooks</span><span class="tag-chip">Multi-API</span></div>
-        <a href="https://wa.me/18295420292?text=Hola%20Santo%2C%20quiero%20automatizar%20procesos%20con%20n8n." target="_blank" rel="noopener" class="service-btn">Consultar proyecto →</a>
+        <div class="service-tag">Medios y operaciones</div>
+        <h3>Video, procesos y finanzas</h3>
+        <p style="color:var(--muted);font-size:0.85rem;margin-top:6px;">Procesamiento de video y audio por código, y experiencia real en operaciones financieras: liquidaciones, conciliaciones y control de plazos.</p>
+        <div class="service-chips"><span class="tag-chip">FFmpeg</span><span class="tag-chip">Remotion</span><span class="tag-chip">Git</span><span class="tag-chip">Conciliaciones</span><span class="tag-chip">Mercado de valores</span></div>
       </div>
     </div>
   </div>
@@ -691,152 +685,39 @@
   </div>
 </section>
 
-<!-- ════════════════════════ HOW IT WORKS ══════════════ -->
-<section id="como-funciona" class="section">
+<!-- ═══════════════════════════════ EXPERIENCE ═══════ -->
+<section id="experiencia" class="section">
   <div class="container">
     <div class="section-title">
-      <div class="badge">El proceso</div>
-      <h2>Contenido en <span class="text-primary">piloto automático</span> en 3 pasos</h2>
-      <p>Sin curva de aprendizaje. Sin trabajo técnico de tu parte. Solo resultados.</p>
+      <div class="badge">Experiencia</div>
+      <h2>Mi <span class="text-primary">trayectoria</span></h2>
+      <p>Desarrollo de producto con IA, con una base sólida en operaciones financieras.</p>
     </div>
     <div class="steps-wrap">
       <div class="steps-line"></div>
       <div class="step-row fade-in">
-        <div class="step-num">01</div>
+        <div class="step-num">2019</div>
         <div class="step-card">
-          <h3>Onboarding en 48 hrs</h3>
-          <p style="color:var(--muted);font-size:0.85rem;margin-top:6px">Definimos tu industria, tono de voz, audiencia y objetivos. Una llamada de 30 minutos es todo lo que necesitamos.</p>
-          <div class="step-chips"><span class="tag-chip">Industria</span><span class="tag-chip">Tono</span><span class="tag-chip">Audiencia</span><span class="tag-chip">Objetivos</span></div>
+          <h3>Desarrollador de Software y Automatización con IA · Independiente (SMR / ViralTech)</h3>
+          <p style="color:var(--muted);font-size:0.85rem;margin-top:6px">2019 – hoy. Diseño, desarrollo y publicación de mis propios productos: KLK Marketplace en producción, Ráfaga Studio (open source), StreamAI Studio, apps Android y pipelines de contenido automatizados con IA.</p>
+          <div class="step-chips"><span class="tag-chip">n8n</span><span class="tag-chip">Agentes de IA</span><span class="tag-chip">React Native</span><span class="tag-chip">Python</span><span class="tag-chip">Firebase</span></div>
         </div>
       </div>
       <div class="step-row fade-in delay-1">
-        <div class="step-num">02</div>
+        <div class="step-num">2015</div>
         <div class="step-card">
-          <h3>Configuramos tu Agente AI</h3>
-          <p style="color:var(--muted);font-size:0.85rem;margin-top:6px">Activamos tu flujo personalizado en n8n conectado a Gemini AI. Tu agente aprende de tu negocio y genera contenido auténtico.</p>
-          <div class="step-chips"><span class="tag-chip">n8n Workflow</span><span class="tag-chip">Gemini AI</span><span class="tag-chip">Personalización</span></div>
+          <h3>Auxiliar de Operaciones · Vertex Valores, Puesto de Bolsa</h3>
+          <p style="color:var(--muted);font-size:0.85rem;margin-top:6px">2015 – 2025. Liquidación y registro de operaciones de compra, venta y mutuo de títulos valores; gestión con CEVALDOM y el sistema LBTR del Banco Central; conciliaciones e información financiera confidencial.</p>
+          <div class="step-chips"><span class="tag-chip">Operaciones</span><span class="tag-chip">Conciliaciones</span><span class="tag-chip">Cumplimiento de plazos</span></div>
         </div>
       </div>
       <div class="step-row fade-in delay-2">
-        <div class="step-num">03</div>
+        <div class="step-num">📘</div>
         <div class="step-card">
-          <h3>Contenido diario automático</h3>
-          <p style="color:var(--muted);font-size:0.85rem;margin-top:6px">Publicamos por ti, todos los días. Blogs, posts en Instagram, LinkedIn, Facebook y newsletters — cada pieza adaptada a tu industria.</p>
-          <div class="step-chips"><span class="tag-chip">Blog</span><span class="tag-chip">Instagram</span><span class="tag-chip">LinkedIn</span><span class="tag-chip">Facebook</span><span class="tag-chip">Newsletter</span></div>
+          <h3>Formación</h3>
+          <p style="color:var(--muted);font-size:0.85rem;margin-top:6px">Estudios universitarios (5 semestres, en pausa) y formación autodidacta continua en software e IA. Autor del libro y curso «Automatiza Todo con n8n y Agentes IA».</p>
+          <div class="step-chips"><span class="tag-chip">Autodidacta</span><span class="tag-chip">n8n</span><span class="tag-chip">IA aplicada</span></div>
         </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ════════════════════════════ PRICING ══════════════ -->
-<section id="precios" class="section section-alt">
-  <div class="container">
-    <div class="section-title">
-      <div class="badge">Precios</div>
-      <h2>Planes simples, <span class="text-primary">sin contratos</span></h2>
-      <p>Cancela cuando quieras. Empieza cuando quieras.</p>
-    </div>
-    <div class="pricing-grid">
-      <div class="pricing-card fade-in">
-        <h3>Básico</h3>
-        <p style="color:var(--muted);font-size:0.78rem;margin-top:4px">Perfecto para comenzar</p>
-        <div style="margin-top:1rem"><span class="price-val">$200</span><span class="price-period">/mes</span></div>
-        <div class="price-setup">Setup $400 único</div>
-        <ul class="price-features">
-          <li class="price-feature"><span class="price-check">✓</span> 5 posts por semana</li>
-          <li class="price-feature"><span class="price-check">✓</span> 2 plataformas</li>
-          <li class="price-feature"><span class="price-check">✓</span> Blog incluido</li>
-          <li class="price-feature"><span class="price-check">✓</span> Reportes mensuales</li>
-          <li class="price-feature"><span class="price-check">✓</span> Soporte por email</li>
-        </ul>
-        <a href="https://wa.me/18295420292?text=Hola%20Santo%2C%20me%20interesa%20el%20plan%20B%C3%A1sico." target="_blank" rel="noopener" class="price-btn outline">Empezar ahora</a>
-      </div>
-      <div class="pricing-card featured fade-in delay-1">
-        <div class="pricing-badge">Más popular</div>
-        <h3>Pro</h3>
-        <p style="color:var(--muted);font-size:0.78rem;margin-top:4px">El más elegido por pymes</p>
-        <div style="margin-top:1rem"><span class="price-val accent">$350</span><span class="price-period">/mes</span></div>
-        <div class="price-setup">Setup $600 único</div>
-        <ul class="price-features">
-          <li class="price-feature"><span class="price-check">✓</span> 10 posts por semana</li>
-          <li class="price-feature"><span class="price-check">✓</span> 4 plataformas</li>
-          <li class="price-feature"><span class="price-check">✓</span> Blog incluido</li>
-          <li class="price-feature"><span class="price-check">✓</span> Analytics avanzado</li>
-          <li class="price-feature"><span class="price-check">✓</span> Reportes quincenales</li>
-          <li class="price-feature"><span class="price-check">✓</span> Soporte prioritario</li>
-        </ul>
-        <a href="https://wa.me/18295420292?text=Hola%20Santo%2C%20me%20interesa%20el%20plan%20Pro." target="_blank" rel="noopener" class="price-btn filled">Empezar ahora</a>
-      </div>
-      <div class="pricing-card fade-in delay-2">
-        <h3>Enterprise</h3>
-        <p style="color:var(--muted);font-size:0.78rem;margin-top:4px">Para negocios en escala</p>
-        <div style="margin-top:1rem"><span class="price-val">$600</span><span class="price-period">/mes</span></div>
-        <div class="price-setup">Setup $1,000 único</div>
-        <ul class="price-features">
-          <li class="price-feature"><span class="price-check">✓</span> Posts ilimitados</li>
-          <li class="price-feature"><span class="price-check">✓</span> 6+ plataformas</li>
-          <li class="price-feature"><span class="price-check">✓</span> Blog incluido</li>
-          <li class="price-feature"><span class="price-check">✓</span> Analytics en tiempo real</li>
-          <li class="price-feature"><span class="price-check">✓</span> Manager dedicado</li>
-          <li class="price-feature"><span class="price-check">✓</span> SLA garantizado</li>
-        </ul>
-        <a href="https://wa.me/18295420292?text=Hola%20Santo%2C%20me%20interesa%20el%20plan%20Enterprise." target="_blank" rel="noopener" class="price-btn outline">Contactar</a>
-      </div>
-    </div>
-    <p style="text-align:center;font-size:0.72rem;color:var(--muted);margin-top:2rem">* Precios en USD. Todos los planes incluyen 2 semanas de prueba gratuita.</p>
-  </div>
-</section>
-
-<!-- ═════════════════════════════════ FAQ ══════════════ -->
-<section id="faq" class="section">
-  <div class="container">
-    <div class="section-title">
-      <div class="badge">FAQ</div>
-      <h2>Preguntas <span class="text-primary">frecuentes</span></h2>
-    </div>
-    <div class="faq-list">
-      <div class="faq-item">
-        <button class="faq-btn" onclick="toggleFaq(this)">
-          <span class="faq-q">¿Cómo se adapta el contenido a mi industria?</span>
-          <span class="faq-icon">+</span>
-        </button>
-        <div class="faq-answer"><p>Durante el onboarding, recopilamos información detallada sobre tu negocio: industria, servicios, público objetivo, tono de comunicación y competidores. Con esto, configuramos Gemini AI con un prompt personalizado para tu marca.</p></div>
-      </div>
-      <div class="faq-item">
-        <button class="faq-btn" onclick="toggleFaq(this)">
-          <span class="faq-q">¿Necesito darles acceso a mis redes sociales?</span>
-          <span class="faq-icon">+</span>
-        </button>
-        <div class="faq-answer"><p>Sí, pero de forma segura. Utilizamos tokens de API oficiales de cada plataforma. Tus contraseñas nunca son compartidas. Puedes revocar el acceso en cualquier momento desde tu configuración.</p></div>
-      </div>
-      <div class="faq-item">
-        <button class="faq-btn" onclick="toggleFaq(this)">
-          <span class="faq-q">¿Puedo cancelar en cualquier momento?</span>
-          <span class="faq-icon">+</span>
-        </button>
-        <div class="faq-answer"><p>Absolutamente. No tenemos contratos anuales ni cargos de cancelación. Creemos que debemos ganarnos tu continuidad cada mes con resultados reales.</p></div>
-      </div>
-      <div class="faq-item">
-        <button class="faq-btn" onclick="toggleFaq(this)">
-          <span class="faq-q">¿Cuánto tarda el setup inicial?</span>
-          <span class="faq-icon">+</span>
-        </button>
-        <div class="faq-answer"><p>El setup completo toma entre 48 y 72 horas hábiles. Esto incluye la llamada de incorporación, configuración del flujo n8n, personalización en Gemini AI y publicación del primer contenido de prueba.</p></div>
-      </div>
-      <div class="faq-item">
-        <button class="faq-btn" onclick="toggleFaq(this)">
-          <span class="faq-q">¿El contenido lo reviso antes de publicar?</span>
-          <span class="faq-icon">+</span>
-        </button>
-        <div class="faq-answer"><p>Por defecto el sistema publica automáticamente. Sin embargo, si prefieres control editorial, configuramos un flujo de aprobación donde recibes el contenido 24 hrs antes por WhatsApp para aprobar o editar.</p></div>
-      </div>
-      <div class="faq-item">
-        <button class="faq-btn" onclick="toggleFaq(this)">
-          <span class="faq-q">¿También desarrollan apps y software a medida?</span>
-          <span class="faq-icon">+</span>
-        </button>
-        <div class="faq-answer"><p>Sí. Además de la agencia de contenido, Santo Montilla ofrece desarrollo de apps Android, sistemas web (React + Node.js), software empresarial y agentes de automatización n8n personalizados. Contáctanos por WhatsApp para una cotización sin costo.</p></div>
       </div>
     </div>
   </div>
@@ -844,22 +725,17 @@
 
 <!-- ══════════════════════════════════ CTA ══════════════ -->
 <section id="cta-section">
-  <div class="container">
-    <div class="badge" style="background:rgba(15,17,23,0.15);border-color:rgba(15,17,23,0.2);color:#0F1117">Contacto directo</div>
-    <h2>¿Listo para automatizar tu negocio?</h2>
-    <p>Escríbeme directamente por WhatsApp o email — respondo en menos de 2 horas.</p>
+  <div class="container" id="contacto">
+    <div class="badge" style="background:rgba(15,17,23,0.15);border-color:rgba(15,17,23,0.2);color:#0F1117">Contacto</div>
+    <h2>¿Buscas a alguien para tu equipo?</h2>
+    <p>Estoy disponible para empleo remoto o proyectos freelance. Escríbeme y te respondo el mismo día.</p>
     <div class="cta-btns">
-      <a href="https://wa.me/18295420292?text=Hola%20Santo%2C%20vi%20tu%20portfolio%20y%20quiero%20m%C3%A1s%20informaci%C3%B3n." target="_blank" rel="noopener" class="cta-btn-dark">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="#25D366"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
-        Escribir por WhatsApp
-      </a>
-      <a href="mailto:santo2910@hotmail.com?subject=Consulta%20de%20servicios" class="cta-btn-light">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0F1117" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 7l10 7 10-7"/></svg>
-        Enviar email
-      </a>
+      <a href="mailto:santo2910@hotmail.com?subject=Oportunidad%20de%20empleo" class="cta-btn-dark">Enviar email</a>
+      <a href="https://wa.me/18295420292?text=Hola%20Santo%2C%20vi%20tu%20portafolio%20y%20me%20interesa%20tu%20perfil." target="_blank" rel="noopener" class="cta-btn-light">Escribir por WhatsApp</a>
+      <a href="https://github.com/santo29" target="_blank" rel="noopener" class="cta-btn-light">Ver GitHub</a>
     </div>
     <div class="cta-badges">
-      <span>🚀 Setup en 72 hrs</span><span>🔄 Sin contratos</span><span>💬 Soporte en español</span><span>🌎 LATAM + USA</span>
+      <span>🌎 100% remoto</span><span>🕐 Horario de América (GMT-4)</span><span>💬 Español</span><span>📅 Disponible de inmediato</span>
     </div>
   </div>
 </section>
@@ -870,20 +746,18 @@
     <div class="footer-grid">
       <div>
         <div class="footer-logo-wrap">
-          <svg width="26" height="26" viewBox="0 0 32 32" fill="none"><rect width="32" height="32" rx="8" fill="#00C896" fill-opacity="0.12"/><path d="M9 24L16 9L23 24" stroke="#00C896" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M11.5 19L20.5 19" stroke="#00C896" stroke-width="2.5" stroke-linecap="round"/><circle cx="16" cy="9" r="2" fill="#00C896"/></svg>
-          <div><div style="font-weight:700;font-size:0.85rem;color:var(--text)">AutoContent</div><div style="font-size:0.5rem;font-weight:600;color:var(--primary);letter-spacing:0.12em">AI AGENCY</div></div>
+          <svg width="26" height="26" viewBox="0 0 32 32" fill="none"><rect width="32" height="32" rx="8" fill="#00C896" fill-opacity="0.12"/><text x="16" y="21" text-anchor="middle" font-family="Satoshi,system-ui,sans-serif" font-weight="700" font-size="13" fill="#00C896">SM</text></svg>
+          <div><div style="font-weight:700;font-size:0.85rem;color:var(--text)">Santo Montilla</div><div style="font-size:0.5rem;font-weight:600;color:var(--primary);letter-spacing:0.12em">SOFTWARE · IA</div></div>
         </div>
-        <p class="footer-desc">Automatización de contenido AI + desarrollo de apps y software. Fundado por <strong style="color:var(--text)">Santo Montilla</strong>. Trabajo 100% remoto.</p>
-        <div class="footer-available"><span class="pulse-dot" style="width:7px;height:7px;border-radius:50%;background:var(--primary);display:inline-block"></span>Disponible para proyectos</div>
+        <p class="footer-desc">Desarrollador de software y especialista en automatización con IA. Trabajo 100% remoto.</p>
+        <div class="footer-available"><span class="pulse-dot" style="width:7px;height:7px;border-radius:50%;background:var(--primary);display:inline-block"></span>Disponible para empleo remoto</div>
       </div>
       <div class="footer-col">
-        <h4>Navegación</h4>
-        <ul>
           <li><button onclick="scrollTo('sobre-mi')">Sobre mí</button></li>
-          <li><button onclick="scrollTo('servicios')">Servicios</button></li>
+          <li><button onclick="scrollTo('habilidades')">Habilidades</button></li>
           <li><button onclick="scrollTo('proyectos')">Proyectos</button></li>
-          <li><button onclick="scrollTo('precios')">Precios</button></li>
-          <li><button onclick="scrollTo('faq')">FAQ</button></li>
+          <li><button onclick="scrollTo('experiencia')">Experiencia</button></li>
+          <li><button onclick="scrollTo('contacto')">Contacto</button></li>
         </ul>
       </div>
       <div class="footer-col">
@@ -898,8 +772,8 @@
       </div>
     </div>
     <div class="footer-bottom">
-      <p>© 2026 Santo Montilla · AutoContent AI Agency</p>
-      <p>Powered by n8n + Gemini AI</p>
+      <p>© 2026 Santo Montilla</p>
+      <p>Hecho con HTML, CSS y JavaScript</p>
     </div>
   </div>
 </footer>
@@ -915,13 +789,13 @@
     <button class="wa-close" onclick="toggleWaChat()">✕</button>
   </div>
   <div class="wa-messages" id="wa-messages">
-    <div class="wa-bubble"><p>¡Hola! 👋 Soy el asistente de Santo Montilla. ¿En qué puedo ayudarte hoy?</p></div>
-    <div class="wa-bubble"><p>¿Te interesa alguno de estos servicios?</p></div>
+    <div class="wa-bubble"><p>¡Hola! 👋 Gracias por visitar mi portafolio.</p></div>
+    <div class="wa-bubble"><p>¿Sobre qué te gustaría hablar?</p></div>
     <div class="wa-replies">
-      <button class="wa-reply-btn" onclick="waReply('🤖 Automatización de contenido','Hola Santo, me interesa la automatización de contenido.')">🤖 Automatización de contenido</button>
-      <button class="wa-reply-btn" onclick="waReply('📱 Desarrollo de app','Hola Santo, necesito desarrollar una app móvil.')">📱 Desarrollo de app</button>
-      <button class="wa-reply-btn" onclick="waReply('💻 Software a medida','Hola Santo, quiero un software personalizado.')">💻 Software a medida</button>
-      <button class="wa-reply-btn" onclick="waReply('💬 Hablar directamente','Hola Santo, vi tu portfolio y quiero hablar contigo.')">💬 Hablar con Santo directamente</button>
+      <button class="wa-reply-btn" onclick="waReply('💼 Oferta de empleo','Hola Santo, vi tu portafolio y tenemos una oferta de empleo que puede interesarte.')">💼 Oferta de empleo</button>
+      <button class="wa-reply-btn" onclick="waReply('📅 Agendar entrevista','Hola Santo, nos gustaría agendar una entrevista contigo.')">📅 Agendar entrevista</button>
+      <button class="wa-reply-btn" onclick="waReply('🧩 Proyecto freelance','Hola Santo, tenemos un proyecto freelance de automatización o IA.')">🧩 Proyecto freelance</button>
+      <button class="wa-reply-btn" onclick="waReply('💬 Hablar directamente','Hola Santo, vi tu portafolio y quiero hablar contigo.')">💬 Hablar con Santo directamente</button>
     </div>
   </div>
   <div class="wa-input-row">
